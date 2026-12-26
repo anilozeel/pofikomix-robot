@@ -64,8 +64,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-26 22:00",
   "dosya": "medya/hikaye-1227-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Bu penguen taş çalar!"
+  "durum": "paylaşıldı",
+  "baslik": "Bu penguen taş çalar!",
+  "medya_id": "18086429291727178"
  },
  {
   "id": "hikaye-1227b-1",
