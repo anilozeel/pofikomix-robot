@@ -85,10 +85,26 @@ def dene(plan):
         k = next((k for k in plan if k["tur"] == tur and k["durum"] == "bekliyor"), None)
         if k: hazirla(uid, k); print("Hazırlandı, YAYINLANMADI:", k["id"])
 
+def oku(): return json.load(open(PLAN, encoding="utf-8"))
+
+def nobet(saat):
+    """GitHub zamanlayıcısı seyrek çalıştığı için: uyanınca nöbette kalır, sıradakileri saatinde paylaşır."""
+    bitis = dt.datetime.now(TR) + dt.timedelta(hours=saat); hata = False
+    while True:
+        # Bilgisayardan gelen plan değişikliği alınır; alınamazsa eldeki planla paylaşma, çift paylaşım olmasın
+        if subprocess.run(["git", "pull", "-q", "--ff-only"]).returncode == 0:
+            hata = paylas(oku(), dt.datetime.now(TR))
+        else: hata = True; print("Plan güncellenemedi")
+        simdi = dt.datetime.now(TR)
+        kalan = [zaman(k) for k in oku() if k["durum"] == "bekliyor"]
+        if not kalan or min(kalan) >= bitis or simdi >= bitis: return hata
+        time.sleep(max(20, min(600, (min(kalan) - simdi).total_seconds() + 5) if min(kalan) > simdi else 300))
+
 if __name__ == "__main__":
     plan = json.load(open(PLAN, encoding="utf-8"))
     try:
         if sys.argv[1:] == ["dene"]: dene(plan)
         elif os.environ.get("YAYIN") != "acik": print("Yayın kapalı, hiçbir şey paylaşılmadı.")
+        elif sys.argv[1:] == ["nobet"]: sys.exit(1 if nobet(float(os.environ.get("NOBET", "5"))) else 0)
         elif paylas(plan, dt.datetime.now(TR)): sys.exit(1)
     except Hata as e: sys.exit(f"HATA {e}")
