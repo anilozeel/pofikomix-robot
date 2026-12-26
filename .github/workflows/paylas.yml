@@ -1,7 +1,7 @@
 name: Paylaş
 on:
   schedule:
-    - cron: "7,22,37,52 5-20 * * *"   # 08.07-23.52 Türkiye saati
+    - cron: "4,19,34,49 5-20 * * *"   # 08.04-23.49 Türkiye saati
   workflow_dispatch:
     inputs:
       mod:
