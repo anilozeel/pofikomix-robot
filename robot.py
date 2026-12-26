@@ -40,6 +40,7 @@ def hazirla(uid, k):
     if k["tur"] == "reels":
         p = dict(media_type="REELS", video_url=url, caption=k["metin"], share_to_feed="true")
         if k.get("yapay_ses"): p["is_ai_generated"] = "true"
+        if k.get("kapak"): p["cover_url"] = os.environ["MEDYA_URL"].rstrip("/") + "/" + urllib.parse.quote(k["kapak"])
     else: p = dict(media_type="STORIES", image_url=url)
     cid = cagir("POST", f"{uid}/media", **p)["id"]
     son = time.time() + 300
