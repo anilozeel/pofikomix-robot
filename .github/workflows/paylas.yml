@@ -1,0 +1,33 @@
+name: Paylaş
+on:
+  schedule:
+    - cron: "7,22,37,52 5-20 * * *"   # 08.07-23.52 Türkiye saati
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "dene: yayınlamadan sınar"
+        type: choice
+        options: [dene, paylas]
+        default: dene
+permissions:
+  contents: write
+concurrency:
+  group: paylas
+  cancel-in-progress: false
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.repository.default_branch }}" }
+      - run: |
+          git config user.name "pofikomix-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$MOD" = "dene" ]; then python3 robot.py dene; else python3 robot.py; fi
+        env:
+          MOD: ${{ inputs.mod }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YAYIN: ${{ vars.YAYIN }}
+          MEDYA_URL: ${{ vars.MEDYA_URL }}
+          KAYDET_KOMUTU: bash kaydet.sh
