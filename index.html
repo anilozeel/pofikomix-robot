@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pofikomix takvimi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0e1f;color:#f3f4fa;font:16px/1.4 system-ui,"Segoe UI",sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 60px}h1{margin:0;font-size:28px;color:#ffd61e}
+#ozet{color:#b4bad0;margin:6px 0 0}h2{font-size:19px;margin:32px 0 10px;padding-bottom:8px;border-bottom:1px solid #29304d}
+.k{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #1a2038;color:inherit;text-decoration:none}
+.k img{width:54px;height:96px;object-fit:cover;border-radius:8px;background:#1a2038;flex:none}
+.s{font-weight:700;font-variant-numeric:tabular-nums;width:52px;flex:none}.b{flex:1;min-width:0}.b b{display:block;font-weight:600}
+.b span{color:#b4bad0;font-size:14px}.d{font-size:14px;text-align:right;flex:none;max-width:96px}
+.bekliyor{color:#b4bad0}.tamam{color:#5fdd9d}.sorun{color:#ff8d85}.sira{color:#ffd61e;font-weight:700}
+</style></head><body><main><h1>Pofikomix takvimi</h1><p id="ozet">Yükleniyor…</p><div id="liste"></div></main>
+<script>
+const D={"bekliyor":["Bekliyor","bekliyor"],"paylaşıldı":["Paylaşıldı","tamam"],"deneniyor":["Kontrol et","sorun"],"kaçtı":["Paylaşılamadı","sorun"]};
+const e=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const al=async u=>{const r=await fetch(u+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;return r.json()};
+async function yukle(){
+ let p;try{p=await al("https://raw.githubusercontent.com/anilozeel/pofikomix-robot/main/plan.json")}catch{try{p=await al("plan.json")}catch{ozet.textContent="Liste açılamadı, sayfayı yenile.";return}}
+ const an=k=>new Date(k.zaman.replace(" ","T")+":00+03:00");p.sort((a,b)=>an(a)-an(b));
+ const say=f=>p.filter(f).length,sira=p.find(k=>k.durum=="bekliyor"),sorun=say(k=>k.durum=="kaçtı"||k.durum=="deneniyor");
+ ozet.textContent=`${say(k=>k.durum=="paylaşıldı")} paylaşıldı, ${say(k=>k.durum=="bekliyor")} bekliyor`+(sorun?`, ${sorun} tanesine bakılmalı`:"");
+ const L=document.createDocumentFragment();let g="";
+ for(const k of p){const t=an(k),gun=t.toLocaleDateString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"});
+  if(gun!=g){L.append(e("h2","",gun));g=gun}
+  const a=e("a","k");a.href=k.dosya;const i=e("img");i.loading="lazy";i.alt="";i.src="kapak/"+k.id+".jpg";
+  const b=e("div","b");b.append(e("b","",k.baslik||k.id),e("span","",k.tur=="reels"?"Reels":"Hikaye"));
+  const [y,c]=k==sira?["Sıradaki","sira"]:D[k.durum]||[k.durum,"sorun"];
+  a.append(e("div","s",k.zaman.slice(11)),i,b,e("div","d "+c,y));L.append(a)}
+ liste.replaceChildren(L)}
+yukle();setInterval(yukle,300000);
+</script></body></html>

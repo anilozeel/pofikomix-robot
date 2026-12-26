@@ -4,14 +4,16 @@
   "tur": "hikaye",
   "zaman": "2026-12-26 09:30",
   "dosya": "medya/hikaye-1227-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Japon balığı 3 saniyede unutmaz!"
  },
  {
   "id": "hikaye-1227-2",
   "tur": "hikaye",
   "zaman": "2026-12-26 13:30",
   "dosya": "medya/hikaye-1227-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Flamingolar pembe doğmaz!"
  },
  {
   "id": "japon-baligi",
@@ -20,35 +22,50 @@
   "dosya": "medya/japon-baligi.mp4",
   "metin": "Japon balığı gerçekten 3 saniyede unutur mu? 🐠\n\nHayır! Kola basmayı, hatta doğru saati bile öğreniyorlar. Sence bu efsane nereden çıktı? 👇\n\n#JaponBalığı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Japon balığı gerçekten 3 saniyede unutur mu?"
  },
  {
   "id": "hikaye-1227-3",
   "tur": "hikaye",
   "zaman": "2026-12-26 17:30",
   "dosya": "medya/hikaye-1227-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kelebekler ayağıyla tat alır!"
+ },
+ {
+  "id": "agir-hastalik",
+  "tur": "reels",
+  "zaman": "2026-12-26 19:00",
+  "dosya": "medya/agir-hastalik.mp4",
+  "yapay_ses": true,
+  "durum": "bekliyor",
+  "metin": "Ağır hastalık yapan virüs hızlı mı yayılır? 🦠\n\nHastalığın ağırlığı ile yayılma hızı aynı şey değil. MERS bunun iyi bir örneği.\n\nKaynak: Dünya Sağlık Örgütü. Görüntüler temsilidir. Genel bilgilendirme amaçlıdır, tıbbi tavsiye değildir.\n\n#MERS #Virüs #Bilim #BunuBiliyorMuydun #Pofikomix",
+  "baslik": "Ağır hastalık yapan virüs hızlı mı yayılır?"
  },
  {
   "id": "hikaye-1227-4",
   "tur": "hikaye",
   "zaman": "2026-12-26 20:30",
   "dosya": "medya/hikaye-1227-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kutup ayısının derisi siyah!"
  },
  {
   "id": "hikaye-1227-5",
   "tur": "hikaye",
   "zaman": "2026-12-26 22:00",
   "dosya": "medya/hikaye-1227-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu penguen taş çalar!"
  },
  {
   "id": "hikaye-1227b-1",
   "tur": "hikaye",
   "zaman": "2026-12-27 09:30",
   "dosya": "medya/hikaye-1227b-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Titanik'in iki kardeşi vardı!"
  },
  {
   "id": "titanik",
@@ -57,14 +74,16 @@
   "dosya": "medya/titanik.mp4",
   "metin": "Titanik'in dördüncü bacası ne işe yarıyordu? 🚢\n\nTitanik'in dört bacası vardı ama biri kazanlara bağlı değildi. Sence bu bir hile miydi? 👇\n\n#Titanik #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Titanik'in dördüncü bacası ne işe yarıyordu?"
  },
  {
   "id": "hikaye-1227b-2",
   "tur": "hikaye",
   "zaman": "2026-12-27 13:30",
   "dosya": "medya/hikaye-1227b-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kelebek dilini rulo yapar!"
  },
  {
   "id": "flamingo",
@@ -73,35 +92,40 @@
   "dosya": "medya/flamingo.mp4",
   "metin": "Flamingolar neden pembe? 🦩\n\nFlamingolar pembe doğmaz, yavrular gri tüylüdür. Pembe rengi yediklerinden alırlar.\n\n#Flamingo #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Flamingolar neden pembe?"
  },
  {
   "id": "hikaye-1227b-3",
   "tur": "hikaye",
   "zaman": "2026-12-27 17:30",
   "dosya": "medya/hikaye-1227b-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Japon balığı eskiden turuncu değildi!"
  },
  {
   "id": "hikaye-1227b-4",
   "tur": "hikaye",
   "zaman": "2026-12-27 20:30",
   "dosya": "medya/hikaye-1227b-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu heykel gemiyle geldi!"
  },
  {
   "id": "hikaye-1227b-5",
   "tur": "hikaye",
   "zaman": "2026-12-27 22:00",
   "dosya": "medya/hikaye-1227b-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Penguen suda uçar gibi yüzer!"
  },
  {
   "id": "hikaye-1228-1",
   "tur": "hikaye",
   "zaman": "2026-12-28 09:30",
   "dosya": "medya/hikaye-1228-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Mona Lisa'nın kaşı nerede?"
  },
  {
   "id": "mona-lisa",
@@ -110,14 +134,16 @@
   "dosya": "medya/mona-lisa.mp4",
   "metin": "Mona Lisa nasıl çalındı? 🖼️\n\n1911'de Louvre'dan çalınan tablo iki yıldan uzun süre saklandı. Sence çalınmasa bu kadar ünlü olur muydu? 👇\n\n#MonaLisa #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Mona Lisa nasıl çalındı?"
  },
  {
   "id": "hikaye-1228-2",
   "tur": "hikaye",
   "zaman": "2026-12-28 13:30",
   "dosya": "medya/hikaye-1228-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Köpek balığının kemiği yok!"
  },
  {
   "id": "kopek-baligi",
@@ -126,35 +152,40 @@
   "dosya": "medya/kopek-baligi.mp4",
   "metin": "Köpek balıkları ağaçlardan daha mı eski? 🦈\n\nEn eski izler yaklaşık 450 milyon yıllık. Tarih, neyin köpek balığı sayıldığına göre değişebiliyor.\n\n#KöpekBalığı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Köpek balıkları ağaçlardan daha mı eski?"
  },
  {
   "id": "hikaye-1228-3",
   "tur": "hikaye",
   "zaman": "2026-12-28 17:30",
   "dosya": "medya/hikaye-1228-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Mona Lisa'yı bu adam çaldı!"
  },
  {
   "id": "hikaye-1228-4",
   "tur": "hikaye",
   "zaman": "2026-12-28 20:30",
   "dosya": "medya/hikaye-1228-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Neden tek ayakta duruyor?"
  },
  {
   "id": "hikaye-1228-5",
   "tur": "hikaye",
   "zaman": "2026-12-28 22:00",
   "dosya": "medya/hikaye-1228-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Titanik'in bir bacası farklıydı!"
  },
  {
   "id": "hikaye-1229-1",
   "tur": "hikaye",
   "zaman": "2026-12-29 09:30",
   "dosya": "medya/hikaye-1229-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Pisa Kulesi yapılırken eğildi!"
  },
  {
   "id": "pisa",
@@ -163,14 +194,16 @@
   "dosya": "medya/pisa.mp4",
   "metin": "Pisa Kulesi neden yıkılmadı?\n\nKule daha yapılırken eğrilmeye başladı. Onu kurtaran, inşaatın yaklaşık 100 yıl durması oldu.\n\n#PisaKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Pisa Kulesi neden yıkılmadı?"
  },
  {
   "id": "hikaye-1229-2",
   "tur": "hikaye",
   "zaman": "2026-12-29 13:30",
   "dosya": "medya/hikaye-1229-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Muz birazcık radyoaktif!"
  },
  {
   "id": "muz",
@@ -179,35 +212,40 @@
   "dosya": "medya/muz.mp4",
   "metin": "Muz üzümsü meyve, peki çilek neden değil? 🍌🍓\n\nBotanikte kurallar mutfaktakinden farklı. Muz üzümsü meyve tarifine uyuyor, çilek ise uymuyor.\n\n#Muz #Çilek #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Muz üzümsü meyve, peki çilek neden değil?"
  },
  {
   "id": "hikaye-1229-3",
   "tur": "hikaye",
   "zaman": "2026-12-29 17:30",
   "dosya": "medya/hikaye-1229-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Japon balığı gözünü kapatamaz!"
  },
  {
   "id": "hikaye-1229-4",
   "tur": "hikaye",
   "zaman": "2026-12-29 20:30",
   "dosya": "medya/hikaye-1229-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bir kule, neredeyse 200 yıl!"
  },
  {
   "id": "hikaye-1229-5",
   "tur": "hikaye",
   "zaman": "2026-12-29 22:00",
   "dosya": "medya/hikaye-1229-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Çileğin üstündekiler çekirdek değil!"
  },
  {
   "id": "hikaye-1230-1",
   "tur": "hikaye",
   "zaman": "2026-12-30 09:30",
   "dosya": "medya/hikaye-1230-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Big Ben kulenin adı değil!"
  },
  {
   "id": "big-ben",
@@ -216,14 +254,16 @@
   "dosya": "medya/big-ben.mp4",
   "metin": "Big Ben aslında kulenin adı değil 🕰️\n\nBig Ben, kulenin içindeki dev çanın adı. Kulenin bugünkü resmî adı ise Elizabeth Kulesi.\n\n#BigBen #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Big Ben aslında kulenin adı değil"
  },
  {
   "id": "hikaye-1230-2",
   "tur": "hikaye",
   "zaman": "2026-12-30 13:30",
   "dosya": "medya/hikaye-1230-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kelebek kanadı pullarla kaplı!"
  },
  {
   "id": "kelebek",
@@ -232,35 +272,40 @@
   "dosya": "medya/kelebek.mp4",
   "metin": "Kelebekler ayağıyla tat alır 🦋\n\nKelebekler konduğu yaprağın tadına ayaklarıyla bakar. Dişiler yumurtalarını bırakacağı bitkiyi böyle seçer.\n\n#Kelebek #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kelebekler ayağıyla tat alır"
  },
  {
   "id": "hikaye-1230-3",
   "tur": "hikaye",
   "zaman": "2026-12-30 17:30",
   "dosya": "medya/hikaye-1230-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Eyfel'in boyu havaya göre değişir!"
  },
  {
   "id": "hikaye-1230-4",
   "tur": "hikaye",
   "zaman": "2026-12-30 20:30",
   "dosya": "medya/hikaye-1230-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Penguenin dizi var!"
  },
  {
   "id": "hikaye-1230-5",
   "tur": "hikaye",
   "zaman": "2026-12-30 22:00",
   "dosya": "medya/hikaye-1230-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Big Ben'in çanı çatlak!"
  },
  {
   "id": "hikaye-1231-1",
   "tur": "hikaye",
   "zaman": "2026-12-31 09:30",
   "dosya": "medya/hikaye-1231-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Özgürlük Heykeli yeşil değildi!"
  },
  {
   "id": "ozgurluk",
@@ -269,14 +314,16 @@
   "dosya": "medya/ozgurluk.mp4",
   "metin": "Özgürlük Heykeli eskiden yeşil değildi 🗽\n\nHeykelin dışı bakır. Bugünkü yeşil renk, bakırın havayla zamanla oluşturduğu tabaka. Videodaki kahverengi hali temsilîdir.\n\n#ÖzgürlükHeykeli #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Özgürlük Heykeli eskiden yeşil değildi"
  },
  {
   "id": "hikaye-1231-2",
   "tur": "hikaye",
   "zaman": "2026-12-31 13:30",
   "dosya": "medya/hikaye-1231-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Penguenin ayağı neden donmaz?"
  },
  {
   "id": "penguen",
@@ -285,35 +332,40 @@
   "dosya": "medya/penguen.mp4",
   "metin": "Bu penguenler birbirinden taş çalıyor 🐧\n\nBazı penguenler yuvasını taştan yapar. İyi taş az olunca komşunun yuvasından çalanlar da olur.\n\n#Penguen #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu penguenler birbirinden taş çalıyor"
  },
  {
   "id": "hikaye-1231-3",
   "tur": "hikaye",
   "zaman": "2026-12-31 17:30",
   "dosya": "medya/hikaye-1231-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu taçta 25 pencere var!"
  },
  {
   "id": "hikaye-1231-4",
   "tur": "hikaye",
   "zaman": "2026-12-31 20:30",
   "dosya": "medya/hikaye-1231-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kutup ayısı penguen yiyemez!"
  },
  {
   "id": "hikaye-1231-5",
   "tur": "hikaye",
   "zaman": "2026-12-31 22:00",
   "dosya": "medya/hikaye-1231-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Eyfel iki yılda yükseldi!"
  },
  {
   "id": "hikaye-0101-1",
   "tur": "hikaye",
   "zaman": "2027-01-01 09:30",
   "dosya": "medya/hikaye-0101-1.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu selfie 1839'dan!"
  },
  {
   "id": "selfie",
@@ -322,14 +374,16 @@
   "dosya": "medya/selfie.mp4",
   "metin": "Bu selfie 1839'da çekildi 📷\n\nRobert Cornelius, 1839'da kendi fotoğrafını çekti. Bilinen en eski selfie'lerden biri sayılıyor.\n\n#Selfie #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu selfie 1839'da çekildi"
  },
  {
   "id": "hikaye-0101-2",
   "tur": "hikaye",
   "zaman": "2027-01-01 13:30",
   "dosya": "medya/hikaye-0101-2.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Eyfel 20 yıl sonra sökülecekti!"
  },
  {
   "id": "kutup-ayisi",
@@ -338,27 +392,31 @@
   "dosya": "medya/kutup-ayisi.mp4",
   "metin": "Kutup ayısının derisi aslında siyah 🐻‍❄️\n\nTüyleri saydam, derisi siyah. Bize beyaz görünmesinin nedeni tüylerin ışığı dağıtması.\n\n#KutupAyısı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Kutup ayısının derisi aslında siyah"
  },
  {
   "id": "hikaye-0101-3",
   "tur": "hikaye",
   "zaman": "2027-01-01 17:30",
   "dosya": "medya/hikaye-0101-3.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Flamingo baş aşağı yemek yer!"
  },
  {
   "id": "hikaye-0101-4",
   "tur": "hikaye",
   "zaman": "2027-01-01 20:30",
   "dosya": "medya/hikaye-0101-4.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Bu hayvan 9 gün yüzebilir!"
  },
  {
   "id": "hikaye-0101-5",
   "tur": "hikaye",
   "zaman": "2027-01-01 22:00",
   "dosya": "medya/hikaye-0101-5.jpg",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "baslik": "Muz üzümsü, çilek değil!"
  }
 ]
