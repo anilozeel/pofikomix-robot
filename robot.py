@@ -4,7 +4,7 @@ Aynı şeyi iki kez paylaşmamak için her kayıt, yayınlanmadan ÖNCE "deneniy
 kaydedilip gönderilir (KAYDET_KOMUTU). Yarıda kalan kayıt kendiliğinden yeniden denenmez.
 """
 import datetime as dt, json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
-API = os.environ.get("IG_API", "https://graph.instagram.com/v27.0")
+API = os.environ.get("IG_API", "https://graph.facebook.com/v27.0")
 PLAN = os.environ.get("PLAN", "plan.json")
 TR = dt.timezone(dt.timedelta(hours=3))
 GECIKME = dt.timedelta(hours=3)   # bundan eski kayıt paylaşılmaz, "kaçtı" olur
@@ -29,11 +29,11 @@ def cagir(yontem, yol, **p):
         raise Hata(f"{yontem} {yol}: bağlantı hatası {getattr(e, 'reason', e)}") from None
 
 def hesap():
-    y = cagir("GET", "me", fields="user_id,username")
-    if isinstance(y.get("data"), list): y = y["data"][0]
+    # Unified login anahtarı birden çok hesabı kapsayabilir: yalnız beklenen hesap seçilir
     beklenen = os.environ.get("IG_KULLANICI", "pofikomix")
-    if y.get("username") != beklenen: raise Hata(f"Anahtar {beklenen} hesabına ait değil")
-    return y["user_id"]
+    for h in cagir("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", []):
+        if h.get("username") == beklenen: return h["id"]
+    raise Hata(f"Anahtar {beklenen} hesabını kapsamıyor")
 
 def hazirla(uid, k):
     url = os.environ["MEDYA_URL"].rstrip("/") + "/" + urllib.parse.quote(k["dosya"])
