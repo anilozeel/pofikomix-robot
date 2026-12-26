@@ -34,8 +34,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-26 17:30",
   "dosya": "medya/hikaye-1227-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Kelebekler ayağıyla tat alır!"
+  "durum": "paylaşıldı",
+  "baslik": "Kelebekler ayağıyla tat alır!",
+  "medya_id": "18127361512954999"
  },
  {
   "id": "agir-hastalik",
