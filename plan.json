@@ -434,6 +434,14 @@
   "baslik": "Muz üzümsü, çilek değil!"
  },
  {
+  "id": "hikaye-0102-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 09:30",
+  "dosya": "medya/hikaye-0102-1.jpg",
+  "baslik": "Kolezyum'da yaklaşık 80 giriş vardı!"
+ },
+ {
   "id": "kolezyum",
   "tur": "reels",
   "durum": "bekliyor",
@@ -443,6 +451,14 @@
   "yapay_ses": true,
   "baslik": "Kolezyum'un çatısı mı vardı?",
   "kapak": "medya/kapak-kolezyum.jpg"
+ },
+ {
+  "id": "hikaye-0102-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 13:30",
+  "dosya": "medya/hikaye-0102-2.jpg",
+  "baslik": "Zürafanın dili yarım metreye yaklaşır!"
  },
  {
   "id": "zurafa",
@@ -456,6 +472,14 @@
   "kapak": "medya/kapak-zurafa.jpg"
  },
  {
+  "id": "hikaye-0102-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 17:30",
+  "dosya": "medya/hikaye-0102-3.jpg",
+  "baslik": "Bir arı ömründe ne kadar bal yapar?"
+ },
+ {
   "id": "bal",
   "tur": "reels",
   "durum": "bekliyor",
@@ -465,6 +489,30 @@
   "yapay_ses": true,
   "baslik": "Bal neden bozulmaz?",
   "kapak": "medya/kapak-bal.jpg"
+ },
+ {
+  "id": "hikaye-0102-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 20:30",
+  "dosya": "medya/hikaye-0102-4.jpg",
+  "baslik": "Zürafanın deseni parmak izi gibi!"
+ },
+ {
+  "id": "hikaye-0102-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 22:00",
+  "dosya": "medya/hikaye-0102-5.jpg",
+  "baslik": "Bal peteği neden altıgen?"
+ },
+ {
+  "id": "hikaye-0103-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 09:30",
+  "dosya": "medya/hikaye-0103-1.jpg",
+  "baslik": "Çin Seddi tek bir duvar değil!"
  },
  {
   "id": "cinseddi",
@@ -478,6 +526,14 @@
   "kapak": "medya/kapak-cinseddi.jpg"
  },
  {
+  "id": "hikaye-0103-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 13:30",
+  "dosya": "medya/hikaye-0103-2.jpg",
+  "baslik": "Baykuş neden sessiz uçar?"
+ },
+ {
   "id": "baykus",
   "tur": "reels",
   "durum": "bekliyor",
@@ -487,6 +543,14 @@
   "yapay_ses": true,
   "baslik": "Baykuş neden kafasını çevirir?",
   "kapak": "medya/kapak-baykus.jpg"
+ },
+ {
+  "id": "hikaye-0103-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 17:30",
+  "dosya": "medya/hikaye-0103-3.jpg",
+  "baslik": "Kışın günler ne zaman uzamaya başlar?"
  },
  {
   "id": "gunes",
@@ -500,6 +564,49 @@
   "kapak": "medya/kapak-gunes.jpg"
  },
  {
+  "id": "hikaye-0103-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 20:30",
+  "dosya": "medya/hikaye-0103-4.jpg",
+  "baslik": "Çin Seddi'nin harcında pirinç var!"
+ },
+ {
+  "id": "hikaye-0103-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 22:00",
+  "dosya": "medya/hikaye-0103-5.jpg",
+  "baslik": "Baykuşun kulakları aynı hizada değil!"
+ },
+ {
+  "id": "hikaye-0104-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 09:30",
+  "dosya": "medya/hikaye-0104-1.jpg",
+  "baslik": "Machu Picchu bulutların arasında!"
+ },
+ {
+  "id": "machu",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 12:00",
+  "dosya": "medya/machu.mp4",
+  "metin": "Machu Picchu'nun taşları nasıl duruyor? ⛰️\n\nHarç yok, ama yüzyıllardır ayakta. Sence bugün böyle bir duvar yapılabilir mi?\n\n#MachuPicchu #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Machu Picchu'nun taşları nasıl duruyor?",
+  "kapak": "medya/kapak-machu.jpg"
+ },
+ {
+  "id": "hikaye-0104-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 13:30",
+  "dosya": "medya/hikaye-0104-2.jpg",
+  "baslik": "Filler kulaklarıyla serinler!"
+ },
+ {
   "id": "fil",
   "tur": "reels",
   "durum": "bekliyor",
@@ -509,6 +616,14 @@
   "yapay_ses": true,
   "baslik": "Filin hortumunda kaç kemik var?",
   "kapak": "medya/kapak-fil.jpg"
+ },
+ {
+  "id": "hikaye-0104-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 17:30",
+  "dosya": "medya/hikaye-0104-3.jpg",
+  "baslik": "Domates aslında bir meyve!"
  },
  {
   "id": "ketcap",
@@ -522,6 +637,30 @@
   "kapak": "medya/kapak-ketcap.jpg"
  },
  {
+  "id": "hikaye-0104-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 20:30",
+  "dosya": "medya/hikaye-0104-4.jpg",
+  "baslik": "Fil suyu hortumuyla içmez!"
+ },
+ {
+  "id": "hikaye-0104-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 22:00",
+  "dosya": "medya/hikaye-0104-5.jpg",
+  "baslik": "İlk ketçapta domates yoktu!"
+ },
+ {
+  "id": "hikaye-0105-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 09:30",
+  "dosya": "medya/hikaye-0105-1.jpg",
+  "baslik": "Stonehenge güneşe göre dizilmiş!"
+ },
+ {
   "id": "stonehenge",
   "tur": "reels",
   "durum": "bekliyor",
@@ -531,6 +670,14 @@
   "yapay_ses": true,
   "baslik": "Stonehenge'in taşları nereden geldi?",
   "kapak": "medya/kapak-stonehenge.jpg"
+ },
+ {
+  "id": "hikaye-0105-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 13:30",
+  "dosya": "medya/hikaye-0105-2.jpg",
+  "baslik": "Devenin üç göz kapağı var!"
  },
  {
   "id": "deve",
@@ -544,6 +691,68 @@
   "kapak": "medya/kapak-deve.jpg"
  },
  {
+  "id": "hikaye-0105-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 17:30",
+  "dosya": "medya/hikaye-0105-3.jpg",
+  "baslik": "Havuç gece görüşü kazandırmaz!"
+ },
+ {
+  "id": "havuc",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 19:00",
+  "dosya": "medya/havuc.mp4",
+  "metin": "Havuç eskiden ne renkti? 🥕\n\nTuruncu havuç sonradan yaygınlaştı. İlk havuçların rengini tahmin et.\n\n#Havuç #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Havuç eskiden ne renkti?",
+  "kapak": "medya/kapak-havuc.jpg"
+ },
+ {
+  "id": "hikaye-0105-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 20:30",
+  "dosya": "medya/hikaye-0105-4.jpg",
+  "baslik": "Stonehenge piramitten eski olabilir!"
+ },
+ {
+  "id": "hikaye-0105-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 22:00",
+  "dosya": "medya/hikaye-0105-5.jpg",
+  "baslik": "Deve dakikalar içinde 100 litre su içebilir!"
+ },
+ {
+  "id": "hikaye-0106-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 09:30",
+  "dosya": "medya/hikaye-0106-1.jpg",
+  "baslik": "Paskalya Adası'nın adı nereden geliyor?"
+ },
+ {
+  "id": "moai",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 12:00",
+  "dosya": "medya/moai.mp4",
+  "metin": "Dev kafaların bedeni var mı? 🗿\n\nFotoğraflarda sadece kafalarını görüyoruz. Peki toprağın altında ne var?\n\n#PaskalyaAdası #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Dev kafaların bedeni var mı?",
+  "kapak": "medya/kapak-moai.jpg"
+ },
+ {
+  "id": "hikaye-0106-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 13:30",
+  "dosya": "medya/hikaye-0106-2.jpg",
+  "baslik": "Zebranın derisi siyah!"
+ },
+ {
   "id": "zebra",
   "tur": "reels",
   "durum": "bekliyor",
@@ -553,6 +762,14 @@
   "yapay_ses": true,
   "baslik": "Zebra neden çizgili?",
   "kapak": "medya/kapak-zebra.jpg"
+ },
+ {
+  "id": "hikaye-0106-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 17:30",
+  "dosya": "medya/hikaye-0106-3.jpg",
+  "baslik": "Yıldırım ne kadar uzakta?"
  },
  {
   "id": "yildirim",
@@ -566,6 +783,49 @@
   "kapak": "medya/kapak-yildirim.jpg"
  },
  {
+  "id": "hikaye-0106-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 20:30",
+  "dosya": "medya/hikaye-0106-4.jpg",
+  "baslik": "Bu heykellerin gözleri de vardı!"
+ },
+ {
+  "id": "hikaye-0106-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 22:00",
+  "dosya": "medya/hikaye-0106-5.jpg",
+  "baslik": "Her zebranın çizgisi farklı!"
+ },
+ {
+  "id": "hikaye-0107-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 09:30",
+  "dosya": "medya/hikaye-0107-1.jpg",
+  "baslik": "Hiyeroglifler hem resim hem ses!"
+ },
+ {
+  "id": "rosetta",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 12:00",
+  "dosya": "medya/rosetta.mp4",
+  "metin": "Mısır yazısı nasıl çözüldü? 📜\n\nTek bir taş, üç ayrı yazı. Binlerce yıllık bir şifre böyle çözüldü.\n\n#RosettaTaşı #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Mısır yazısı nasıl çözüldü?",
+  "kapak": "medya/kapak-rosetta.jpg"
+ },
+ {
+  "id": "hikaye-0107-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 13:30",
+  "dosya": "medya/hikaye-0107-2.jpg",
+  "baslik": "Kaplumbağalar dinozorlarla yaşadı!"
+ },
+ {
   "id": "kaplumbaga",
   "tur": "reels",
   "durum": "bekliyor",
@@ -575,6 +835,14 @@
   "yapay_ses": true,
   "baslik": "Kaplumbağa kabuğundan çıkabilir mi?",
   "kapak": "medya/kapak-kaplumbaga.jpg"
+ },
+ {
+  "id": "hikaye-0107-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 17:30",
+  "dosya": "medya/hikaye-0107-3.jpg",
+  "baslik": "Güneyde de kutup ışığı var!"
  },
  {
   "id": "kuzeyisik",
@@ -588,6 +856,30 @@
   "kapak": "medya/kapak-kuzeyisik.jpg"
  },
  {
+  "id": "hikaye-0107-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 20:30",
+  "dosya": "medya/hikaye-0107-4.jpg",
+  "baslik": "Kaplumbağanın dişi yok!"
+ },
+ {
+  "id": "hikaye-0107-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 22:00",
+  "dosya": "medya/hikaye-0107-5.jpg",
+  "baslik": "Kutup ışıkları gündüz de olur!"
+ },
+ {
+  "id": "hikaye-0108-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 09:30",
+  "dosya": "medya/hikaye-0108-1.jpg",
+  "baslik": "Wright kardeşler bisikletçiydi!"
+ },
+ {
   "id": "wright",
   "tur": "reels",
   "durum": "bekliyor",
@@ -597,6 +889,14 @@
   "yapay_ses": true,
   "baslik": "İlk uçuş kaç saniye sürdü?",
   "kapak": "medya/kapak-wright.jpg"
+ },
+ {
+  "id": "hikaye-0108-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 13:30",
+  "dosya": "medya/hikaye-0108-2.jpg",
+  "baslik": "Deniz atının midesi yok!"
  },
  {
   "id": "denizati",
@@ -610,6 +910,14 @@
   "kapak": "medya/kapak-denizati.jpg"
  },
  {
+  "id": "hikaye-0108-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 17:30",
+  "dosya": "medya/hikaye-0108-3.jpg",
+  "baslik": "Çift gökkuşağının renkleri ters!"
+ },
+ {
   "id": "gokkusagi",
   "tur": "reels",
   "durum": "bekliyor",
@@ -619,6 +927,30 @@
   "yapay_ses": true,
   "baslik": "Gökkuşağının altı nerede?",
   "kapak": "medya/kapak-gokkusagi.jpg"
+ },
+ {
+  "id": "hikaye-0108-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 20:30",
+  "dosya": "medya/hikaye-0108-4.jpg",
+  "baslik": "İlk uçaktan Ay'a 66 yıl!"
+ },
+ {
+  "id": "hikaye-0108-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 22:00",
+  "dosya": "medya/hikaye-0108-5.jpg",
+  "baslik": "Deniz atı da bir balık!"
+ },
+ {
+  "id": "hikaye-0109-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 09:30",
+  "dosya": "medya/hikaye-0109-1.jpg",
+  "baslik": "Golden Gate adını renginden almadı!"
  },
  {
   "id": "goldengate",
@@ -632,6 +964,14 @@
   "kapak": "medya/kapak-goldengate.jpg"
  },
  {
+  "id": "hikaye-0109-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 13:30",
+  "dosya": "medya/hikaye-0109-2.jpg",
+  "baslik": "Arının beş gözü var!"
+ },
+ {
   "id": "ari",
   "tur": "reels",
   "durum": "bekliyor",
@@ -641,6 +981,14 @@
   "yapay_ses": true,
   "baslik": "Arılar birbirine nasıl yol tarif eder?",
   "kapak": "medya/kapak-ari.jpg"
+ },
+ {
+  "id": "hikaye-0109-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 17:30",
+  "dosya": "medya/hikaye-0109-3.jpg",
+  "baslik": "Deniz neden mavi?"
  },
  {
   "id": "deniz",
@@ -654,6 +1002,30 @@
   "kapak": "medya/kapak-deniz.jpg"
  },
  {
+  "id": "hikaye-0109-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 20:30",
+  "dosya": "medya/hikaye-0109-4.jpg",
+  "baslik": "Bal arısı kırmızıyı göremez!"
+ },
+ {
+  "id": "hikaye-0109-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 22:00",
+  "dosya": "medya/hikaye-0109-5.jpg",
+  "baslik": "Karadeniz Akdeniz'den az tuzlu!"
+ },
+ {
+  "id": "hikaye-0110-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 09:30",
+  "dosya": "medya/hikaye-0110-1.jpg",
+  "baslik": "Sfenks tek parça kayadan!"
+ },
+ {
   "id": "sfenks",
   "tur": "reels",
   "durum": "bekliyor",
@@ -663,6 +1035,14 @@
   "yapay_ses": true,
   "baslik": "Sfenks'in burnunu kim kırdı?",
   "kapak": "medya/kapak-sfenks.jpg"
+ },
+ {
+  "id": "hikaye-0110-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 13:30",
+  "dosya": "medya/hikaye-0110-2.jpg",
+  "baslik": "Tembel hayvanın tüyünde yosun var!"
  },
  {
   "id": "tembel",
@@ -676,6 +1056,14 @@
   "kapak": "medya/kapak-tembel.jpg"
  },
  {
+  "id": "hikaye-0110-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 17:30",
+  "dosya": "medya/hikaye-0110-3.jpg",
+  "baslik": "Açık kavrulmuş kahve zayıf değildir!"
+ },
+ {
   "id": "kahve",
   "tur": "reels",
   "durum": "bekliyor",
@@ -685,6 +1073,49 @@
   "yapay_ses": true,
   "baslik": "Kahve çekirdeği aslında ne?",
   "kapak": "medya/kapak-kahve.jpg"
+ },
+ {
+  "id": "hikaye-0110-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 20:30",
+  "dosya": "medya/hikaye-0110-4.jpg",
+  "baslik": "Sfenks'in sakalı da vardı!"
+ },
+ {
+  "id": "hikaye-0110-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 22:00",
+  "dosya": "medya/hikaye-0110-5.jpg",
+  "baslik": "Tembel hayvan iyi yüzer!"
+ },
+ {
+  "id": "hikaye-0111-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 09:30",
+  "dosya": "medya/hikaye-0111-1.jpg",
+  "baslik": "Ayasofya'nın kubbesi bir kez çöktü!"
+ },
+ {
+  "id": "ayasofya",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 12:00",
+  "dosya": "medya/ayasofya.mp4",
+  "metin": "Ayasofya kaç yılda yapıldı? 🕌\n\nBöyle bir yapı için şaşırtıcı bir süre. Ayasofya'yı hiç gezdin mi?\n\n#Ayasofya #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Ayasofya kaç yılda yapıldı?",
+  "kapak": "medya/kapak-ayasofya.jpg"
+ },
+ {
+  "id": "hikaye-0111-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 13:30",
+  "dosya": "medya/hikaye-0111-2.jpg",
+  "baslik": "Kanguru geri geri zıplayamaz!"
  },
  {
   "id": "kanguru",
@@ -698,6 +1129,14 @@
   "kapak": "medya/kapak-kanguru.jpg"
  },
  {
+  "id": "hikaye-0111-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 17:30",
+  "dosya": "medya/hikaye-0111-3.jpg",
+  "baslik": "Safran da elle toplanır!"
+ },
+ {
   "id": "vanilya",
   "tur": "reels",
   "durum": "bekliyor",
@@ -707,6 +1146,49 @@
   "yapay_ses": true,
   "baslik": "Vanilya neden bu kadar pahalı?",
   "kapak": "medya/kapak-vanilya.jpg"
+ },
+ {
+  "id": "hikaye-0111-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 20:30",
+  "dosya": "medya/hikaye-0111-4.jpg",
+  "baslik": "Ayasofya'da Viking yazısı var!"
+ },
+ {
+  "id": "hikaye-0111-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 22:00",
+  "dosya": "medya/hikaye-0111-5.jpg",
+  "baslik": "Kanguru kuyruğunu bacak gibi kullanır!"
+ },
+ {
+  "id": "hikaye-0112-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 09:30",
+  "dosya": "medya/hikaye-0112-1.jpg",
+  "baslik": "Pompeii'de yaya geçidi vardı!"
+ },
+ {
+  "id": "pompei",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 12:00",
+  "dosya": "medya/pompei.mp4",
+  "metin": "Pompeii'de zaman nasıl durdu? 🌋\n\nEkmekler, resimler, sloganlar. Hepsi külün altında kaldı. Sence bizden geriye ne kalırdı?\n\n#Pompeii #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Pompeii'de zaman nasıl durdu?",
+  "kapak": "medya/kapak-pompei.jpg"
+ },
+ {
+  "id": "hikaye-0112-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 13:30",
+  "dosya": "medya/hikaye-0112-2.jpg",
+  "baslik": "Deniz samurunun kürkü rekor kırar!"
  },
  {
   "id": "susamuru",
@@ -720,6 +1202,14 @@
   "kapak": "medya/kapak-susamuru.jpg"
  },
  {
+  "id": "hikaye-0112-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 17:30",
+  "dosya": "medya/hikaye-0112-3.jpg",
+  "baslik": "Sahra bir zamanlar yeşildi!"
+ },
+ {
   "id": "sahra",
   "tur": "reels",
   "durum": "bekliyor",
@@ -729,6 +1219,49 @@
   "yapay_ses": true,
   "baslik": "Çöl, ormanı besler mi?",
   "kapak": "medya/kapak-sahra.jpg"
+ },
+ {
+  "id": "hikaye-0112-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 20:30",
+  "dosya": "medya/hikaye-0112-4.jpg",
+  "baslik": "Pompeii'nin büyük bölümü kazıldı ama!"
+ },
+ {
+  "id": "hikaye-0112-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 22:00",
+  "dosya": "medya/hikaye-0112-5.jpg",
+  "baslik": "Deniz samuru alet kullanır!"
+ },
+ {
+  "id": "hikaye-0113-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 09:30",
+  "dosya": "medya/hikaye-0113-1.jpg",
+  "baslik": "Hezarfen gerçekten uçtu mu?"
+ },
+ {
+  "id": "galata",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 12:00",
+  "dosya": "medya/galata.mp4",
+  "metin": "Galata Kulesi'ni kim yaptı? 🗼\n\nİstanbul fethedilmeden önce de oradaydı. Tepesine hiç çıktın mı?\n\n#GalataKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Galata Kulesi'ni kim yaptı?",
+  "kapak": "medya/kapak-galata.jpg"
+ },
+ {
+  "id": "hikaye-0113-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 13:30",
+  "dosya": "medya/hikaye-0113-2.jpg",
+  "baslik": "En küçük kuş bir arı kadar!"
  },
  {
   "id": "sinekkusu",
@@ -742,6 +1275,14 @@
   "kapak": "medya/kapak-sinekkusu.jpg"
  },
  {
+  "id": "hikaye-0113-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 17:30",
+  "dosya": "medya/hikaye-0113-3.jpg",
+  "baslik": "Antarktika'nın yerlisi yok!"
+ },
+ {
   "id": "antarktika",
   "tur": "reels",
   "durum": "bekliyor",
@@ -751,6 +1292,49 @@
   "yapay_ses": true,
   "baslik": "Dünyanın en büyük çölü nerede?",
   "kapak": "medya/kapak-antarktika.jpg"
+ },
+ {
+  "id": "hikaye-0113-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 20:30",
+  "dosya": "medya/hikaye-0113-4.jpg",
+  "baslik": "Sinek kuşu geceleri kendini kısar!"
+ },
+ {
+  "id": "hikaye-0113-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 22:00",
+  "dosya": "medya/hikaye-0113-5.jpg",
+  "baslik": "Dünyanın en soğuk yeri burada!"
+ },
+ {
+  "id": "hikaye-0114-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 09:30",
+  "dosya": "medya/hikaye-0114-1.jpg",
+  "baslik": "Efes bir liman şehriydi!"
+ },
+ {
+  "id": "efes",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 12:00",
+  "dosya": "medya/efes.mp4",
+  "metin": "Bu kütüphane bir mezar mı? 🏛️\n\nÜnlü cephenin altında bir sır var. Efes'i gördün mü?\n\n#Efes #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Bu kütüphane bir mezar mı?",
+  "kapak": "medya/kapak-efes.jpg"
+ },
+ {
+  "id": "hikaye-0114-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 13:30",
+  "dosya": "medya/hikaye-0114-2.jpg",
+  "baslik": "Kedinin burnu desen desen!"
  },
  {
   "id": "karinca",
@@ -764,6 +1348,14 @@
   "kapak": "medya/kapak-karinca.jpg"
  },
  {
+  "id": "hikaye-0114-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 17:30",
+  "dosya": "medya/hikaye-0114-3.jpg",
+  "baslik": "Dünyanın yedi harikasından biri buradaydı!"
+ },
+ {
   "id": "kedi",
   "tur": "reels",
   "durum": "bekliyor",
@@ -773,6 +1365,49 @@
   "yapay_ses": true,
   "baslik": "Kediler tatlıyı neden sevmez?",
   "kapak": "medya/kapak-kedi.jpg"
+ },
+ {
+  "id": "hikaye-0114-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 20:30",
+  "dosya": "medya/hikaye-0114-4.jpg",
+  "baslik": "Karıncalar neden sıra hâlinde yürür?"
+ },
+ {
+  "id": "hikaye-0114-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 22:00",
+  "dosya": "medya/hikaye-0114-5.jpg",
+  "baslik": "Kediler günün çoğunda uyur!"
+ },
+ {
+  "id": "hikaye-0115-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 09:30",
+  "dosya": "medya/hikaye-0115-1.jpg",
+  "baslik": "Peribacaları nasıl oluştu?"
+ },
+ {
+  "id": "kapadokya",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 12:00",
+  "dosya": "medya/kapadokya.mp4",
+  "metin": "Yerin altında şehir olur mu? 🎈\n\nPeribacalarını herkes biliyor. Peki ya metrelerce aşağıdaki şehirler?\n\n#Kapadokya #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Yerin altında şehir olur mu?",
+  "kapak": "medya/kapak-kapadokya.jpg"
+ },
+ {
+  "id": "hikaye-0115-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 13:30",
+  "dosya": "medya/hikaye-0115-2.jpg",
+  "baslik": "Bukalemunun gözleri ayrı ayrı döner!"
  },
  {
   "id": "bukalemun",
@@ -786,6 +1421,14 @@
   "kapak": "medya/kapak-bukalemun.jpg"
  },
  {
+  "id": "hikaye-0115-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 17:30",
+  "dosya": "medya/hikaye-0115-3.jpg",
+  "baslik": "Satrançta vezir eskiden çok zayıftı!"
+ },
+ {
   "id": "satranc",
   "tur": "reels",
   "durum": "bekliyor",
@@ -795,6 +1438,49 @@
   "yapay_ses": true,
   "baslik": "Satrançta kaç farklı oyun mümkün?",
   "kapak": "medya/kapak-satranc.jpg"
+ },
+ {
+  "id": "hikaye-0115-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 20:30",
+  "dosya": "medya/hikaye-0115-4.jpg",
+  "baslik": "Bukalemunun dili boyundan uzun!"
+ },
+ {
+  "id": "hikaye-0115-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 22:00",
+  "dosya": "medya/hikaye-0115-5.jpg",
+  "baslik": "Şah mat ne demek?"
+ },
+ {
+  "id": "hikaye-0116-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 09:30",
+  "dosya": "medya/hikaye-0116-1.jpg",
+  "baslik": "Van Gogh 10 yılda 2000'den fazla eser yaptı!"
+ },
+ {
+  "id": "vangogh",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 12:00",
+  "dosya": "medya/vangogh.mp4",
+  "metin": "Yıldızlı Gece nerede yapıldı? 🎨\n\nDünyanın en sevilen resimlerinden biri zor bir dönemde yapıldı. Sence neden bu kadar sevildi?\n\n#VanGogh #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Yıldızlı Gece nerede yapıldı?",
+  "kapak": "medya/kapak-vangogh.jpg"
+ },
+ {
+  "id": "hikaye-0116-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 13:30",
+  "dosya": "medya/hikaye-0116-2.jpg",
+  "baslik": "Kargalar alet yapar!"
  },
  {
   "id": "karga",
@@ -808,6 +1494,14 @@
   "kapak": "medya/kapak-karga.jpg"
  },
  {
+  "id": "hikaye-0116-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 17:30",
+  "dosya": "medya/hikaye-0116-3.jpg",
+  "baslik": "Grafit ile elmas aynı elementten!"
+ },
+ {
   "id": "kalem",
   "tur": "reels",
   "durum": "bekliyor",
@@ -817,6 +1511,68 @@
   "yapay_ses": true,
   "baslik": "Kurşun kalemde kurşun var mı?",
   "kapak": "medya/kapak-kalem.jpg"
+ },
+ {
+  "id": "hikaye-0116-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 20:30",
+  "dosya": "medya/hikaye-0116-4.jpg",
+  "baslik": "Van Gogh neden kendini çizdi?"
+ },
+ {
+  "id": "hikaye-0116-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 22:00",
+  "dosya": "medya/hikaye-0116-5.jpg",
+  "baslik": "Kargalar ölülerinin başında toplanır!"
+ },
+ {
+  "id": "hikaye-0117-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 09:30",
+  "dosya": "medya/hikaye-0117-1.jpg",
+  "baslik": "Eski fotoğraflarda neden gülmüyorlar?"
+ },
+ {
+  "id": "foto",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 12:00",
+  "dosya": "medya/foto.mp4",
+  "metin": "Dünyanın en eski fotoğrafı hangisi? 📷\n\nTek bir kare için saatler gerekti. Senin telefonundaki en eski fotoğraf ne?\n\n#İlkFotoğraf #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Dünyanın en eski fotoğrafı hangisi?",
+  "kapak": "medya/kapak-foto.jpg"
+ },
+ {
+  "id": "hikaye-0117-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 13:30",
+  "dosya": "medya/hikaye-0117-2.jpg",
+  "baslik": "Kar aslında beyaz değil!"
+ },
+ {
+  "id": "kartanesi",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 15:00",
+  "dosya": "medya/kartanesi.mp4",
+  "metin": "Kar tanesi neden altı köşeli? ❄️\n\nCevap suyun kendisinde gizli. Karda hiç yakından baktın mı?\n\n#KarTanesi #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Kar tanesi neden altı köşeli?",
+  "kapak": "medya/kapak-kartanesi.jpg"
+ },
+ {
+  "id": "hikaye-0117-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 17:30",
+  "dosya": "medya/hikaye-0117-3.jpg",
+  "baslik": "Koala ayı değildir!"
  },
  {
   "id": "koala",
@@ -830,6 +1586,49 @@
   "kapak": "medya/kapak-koala.jpg"
  },
  {
+  "id": "hikaye-0117-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 20:30",
+  "dosya": "medya/hikaye-0117-4.jpg",
+  "baslik": "Fotoğraf kelimesi ne demek?"
+ },
+ {
+  "id": "hikaye-0117-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 22:00",
+  "dosya": "medya/hikaye-0117-5.jpg",
+  "baslik": "Kar yağınca neden sessizlik olur?"
+ },
+ {
+  "id": "hikaye-0118-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 09:30",
+  "dosya": "medya/hikaye-0118-1.jpg",
+  "baslik": "İlk Benz otomobilin üç tekeri vardı!"
+ },
+ {
+  "id": "bertha",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 12:00",
+  "dosya": "medya/bertha.mp4",
+  "metin": "İlk uzun araba yolculuğunu kim yaptı? 🚗\n\nKocasına haber vermeden yola çıktı ve tarihe geçti. Sen cesaret eder miydin?\n\n#BerthaBenz #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "İlk uzun araba yolculuğunu kim yaptı?",
+  "kapak": "medya/kapak-bertha.jpg"
+ },
+ {
+  "id": "hikaye-0118-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 13:30",
+  "dosya": "medya/hikaye-0118-2.jpg",
+  "baslik": "Timsah taş yutar!"
+ },
+ {
   "id": "timsah",
   "tur": "reels",
   "durum": "bekliyor",
@@ -839,6 +1638,14 @@
   "yapay_ses": true,
   "baslik": "Timsah dilini çıkarabilir mi?",
   "kapak": "medya/kapak-timsah.jpg"
+ },
+ {
+  "id": "hikaye-0118-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 17:30",
+  "dosya": "medya/hikaye-0118-3.jpg",
+  "baslik": "Buzdağının çoğu suyun altında!"
  },
  {
   "id": "buz",
@@ -852,6 +1659,49 @@
   "kapak": "medya/kapak-buz.jpg"
  },
  {
+  "id": "hikaye-0118-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 20:30",
+  "dosya": "medya/hikaye-0118-4.jpg",
+  "baslik": "Fren balatasında onun payı var!"
+ },
+ {
+  "id": "hikaye-0118-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 22:00",
+  "dosya": "medya/hikaye-0118-5.jpg",
+  "baslik": "Timsahın yakın akrabası kuşlar!"
+ },
+ {
+  "id": "hikaye-0119-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 09:30",
+  "dosya": "medya/hikaye-0119-1.jpg",
+  "baslik": "Göbeklitepe'yi bir çoban mı buldu?"
+ },
+ {
+  "id": "gobekli",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 12:00",
+  "dosya": "medya/gobekli.mp4",
+  "metin": "Göbeklitepe ne kadar eski? 🏺\n\nYazıdan da çanak çömlekten de önce. Sence toprağın altında daha neler var?\n\n#Göbeklitepe #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Göbeklitepe ne kadar eski?",
+  "kapak": "medya/kapak-gobekli.jpg"
+ },
+ {
+  "id": "hikaye-0119-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 13:30",
+  "dosya": "medya/hikaye-0119-2.jpg",
+  "baslik": "Kurbağa suyu derisiyle içer!"
+ },
+ {
   "id": "kurbaga",
   "tur": "reels",
   "durum": "bekliyor",
@@ -861,6 +1711,14 @@
   "yapay_ses": true,
   "baslik": "Donup sonra uyanan kurbağa olur mu?",
   "kapak": "medya/kapak-kurbaga.jpg"
+ },
+ {
+  "id": "hikaye-0119-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 17:30",
+  "dosya": "medya/hikaye-0119-3.jpg",
+  "baslik": "Bazı bambular 120 yılda bir çiçek açar!"
  },
  {
   "id": "bambu",
@@ -874,6 +1732,49 @@
   "kapak": "medya/kapak-bambu.jpg"
  },
  {
+  "id": "hikaye-0119-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 20:30",
+  "dosya": "medya/hikaye-0119-4.jpg",
+  "baslik": "Kurbağa yutarken gözünü kullanır!"
+ },
+ {
+  "id": "hikaye-0119-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 22:00",
+  "dosya": "medya/hikaye-0119-5.jpg",
+  "baslik": "Panda günde ne kadar bambu yer?"
+ },
+ {
+  "id": "hikaye-0120-1",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 09:30",
+  "dosya": "medya/hikaye-0120-1.jpg",
+  "baslik": "Tac Mahal renk değiştirir!"
+ },
+ {
+  "id": "tacmahal",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 12:00",
+  "dosya": "medya/tacmahal.mp4",
+  "metin": "Tac Mahal'in kuleleri neden eğik? 🕌\n\nFotoğrafa dikkatli bak. Kuleler tam dik değil. Sebebi videoda.\n\n#TacMahal #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Tac Mahal'in kuleleri neden eğik?",
+  "kapak": "medya/kapak-tacmahal.jpg"
+ },
+ {
+  "id": "hikaye-0120-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 13:30",
+  "dosya": "medya/hikaye-0120-2.jpg",
+  "baslik": "Ayçiçeği tek bir çiçek değil!"
+ },
+ {
   "id": "aycicegi",
   "tur": "reels",
   "durum": "bekliyor",
@@ -885,6 +1786,14 @@
   "kapak": "medya/kapak-aycicegi.jpg"
  },
  {
+  "id": "hikaye-0120-3",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 17:30",
+  "dosya": "medya/hikaye-0120-3.jpg",
+  "baslik": "Köpekler renk görür!"
+ },
+ {
   "id": "kopek",
   "tur": "reels",
   "durum": "bekliyor",
@@ -894,5 +1803,21 @@
   "yapay_ses": true,
   "baslik": "Köpekler nasıl bu kadar iyi koku alır?",
   "kapak": "medya/kapak-kopek.jpg"
+ },
+ {
+  "id": "hikaye-0120-4",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 20:30",
+  "dosya": "medya/hikaye-0120-4.jpg",
+  "baslik": "Ayçiçeğinin deseninde matematik var!"
+ },
+ {
+  "id": "hikaye-0120-5",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 22:00",
+  "dosya": "medya/hikaye-0120-5.jpg",
+  "baslik": "Köpek kuyruğu her zaman mutluluk demek değil!"
  }
 ]
