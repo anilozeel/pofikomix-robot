@@ -55,8 +55,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-26 20:30",
   "dosya": "medya/hikaye-1227-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Kutup ayısının derisi siyah!"
+  "durum": "paylaşıldı",
+  "baslik": "Kutup ayısının derisi siyah!",
+  "medya_id": "17877170223648731"
  },
  {
   "id": "hikaye-1227-5",
