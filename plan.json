@@ -2,17 +2,52 @@
  {
   "id": "hikaye-1227-1",
   "tur": "hikaye",
-  "zaman": "2026-12-27 09:30",
+  "zaman": "2026-12-26 09:30",
   "dosya": "medya/hikaye-1227-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1227-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-26 13:30",
+  "dosya": "medya/hikaye-1227-2.jpg",
   "durum": "bekliyor"
  },
  {
   "id": "japon-baligi",
   "tur": "reels",
-  "zaman": "2026-12-27 10:30",
+  "zaman": "2026-12-26 15:00",
   "dosya": "medya/japon-baligi.mp4",
   "metin": "Japon balığı gerçekten 3 saniyede unutur mu? 🐠\n\nHayır! Kola basmayı, hatta doğru saati bile öğreniyorlar. Sence bu efsane nereden çıktı? 👇\n\n#JaponBalığı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1227-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-26 17:30",
+  "dosya": "medya/hikaye-1227-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1227-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-26 20:30",
+  "dosya": "medya/hikaye-1227-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1227-5",
+  "tur": "hikaye",
+  "zaman": "2026-12-26 22:00",
+  "dosya": "medya/hikaye-1227-5.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1227b-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-27 09:30",
+  "dosya": "medya/hikaye-1227b-1.jpg",
   "durum": "bekliyor"
  },
  {
@@ -25,10 +60,10 @@
   "durum": "bekliyor"
  },
  {
-  "id": "hikaye-1227-2",
+  "id": "hikaye-1227b-2",
   "tur": "hikaye",
   "zaman": "2026-12-27 13:30",
-  "dosya": "medya/hikaye-1227-2.jpg",
+  "dosya": "medya/hikaye-1227b-2.jpg",
   "durum": "bekliyor"
  },
  {
@@ -41,24 +76,24 @@
   "durum": "bekliyor"
  },
  {
-  "id": "hikaye-1227-3",
+  "id": "hikaye-1227b-3",
   "tur": "hikaye",
   "zaman": "2026-12-27 17:30",
-  "dosya": "medya/hikaye-1227-3.jpg",
+  "dosya": "medya/hikaye-1227b-3.jpg",
   "durum": "bekliyor"
  },
  {
-  "id": "hikaye-1227-4",
+  "id": "hikaye-1227b-4",
   "tur": "hikaye",
   "zaman": "2026-12-27 20:30",
-  "dosya": "medya/hikaye-1227-4.jpg",
+  "dosya": "medya/hikaye-1227b-4.jpg",
   "durum": "bekliyor"
  },
  {
-  "id": "hikaye-1227-5",
+  "id": "hikaye-1227b-5",
   "tur": "hikaye",
   "zaman": "2026-12-27 22:00",
-  "dosya": "medya/hikaye-1227-5.jpg",
+  "dosya": "medya/hikaye-1227b-5.jpg",
   "durum": "bekliyor"
  },
  {
