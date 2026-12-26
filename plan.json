@@ -62,12 +62,26 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-1228-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 09:30",
+  "dosya": "medya/hikaye-1228-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "mona-lisa",
   "tur": "reels",
   "zaman": "2026-12-28 12:00",
   "dosya": "medya/mona-lisa.mp4",
   "metin": "Mona Lisa nasıl çalındı? 🖼️\n\n1911'de Louvre'dan çalınan tablo iki yıldan uzun süre saklandı. Sence çalınmasa bu kadar ünlü olur muydu? 👇\n\n#MonaLisa #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1228-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 13:30",
+  "dosya": "medya/hikaye-1228-2.jpg",
   "durum": "bekliyor"
  },
  {
@@ -80,12 +94,47 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-1228-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 17:30",
+  "dosya": "medya/hikaye-1228-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1228-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 20:30",
+  "dosya": "medya/hikaye-1228-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1228-5",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 22:00",
+  "dosya": "medya/hikaye-1228-5.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1229-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 09:30",
+  "dosya": "medya/hikaye-1229-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "pisa",
   "tur": "reels",
   "zaman": "2026-12-29 12:00",
   "dosya": "medya/pisa.mp4",
   "metin": "Pisa Kulesi neden yıkılmadı?\n\nKule daha yapılırken eğrilmeye başladı. Onu kurtaran, inşaatın yaklaşık 100 yıl durması oldu.\n\n#PisaKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1229-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 13:30",
+  "dosya": "medya/hikaye-1229-2.jpg",
   "durum": "bekliyor"
  },
  {
@@ -98,12 +147,47 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-1229-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 17:30",
+  "dosya": "medya/hikaye-1229-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1229-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 20:30",
+  "dosya": "medya/hikaye-1229-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1229-5",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 22:00",
+  "dosya": "medya/hikaye-1229-5.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1230-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 09:30",
+  "dosya": "medya/hikaye-1230-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "big-ben",
   "tur": "reels",
   "zaman": "2026-12-30 12:00",
   "dosya": "medya/big-ben.mp4",
   "metin": "Big Ben aslında kulenin adı değil 🕰️\n\nBig Ben, kulenin içindeki dev çanın adı. Kulenin bugünkü resmî adı ise Elizabeth Kulesi.\n\n#BigBen #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1230-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 13:30",
+  "dosya": "medya/hikaye-1230-2.jpg",
   "durum": "bekliyor"
  },
  {
@@ -116,12 +200,47 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-1230-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 17:30",
+  "dosya": "medya/hikaye-1230-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1230-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 20:30",
+  "dosya": "medya/hikaye-1230-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1230-5",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 22:00",
+  "dosya": "medya/hikaye-1230-5.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1231-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 09:30",
+  "dosya": "medya/hikaye-1231-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "ozgurluk",
   "tur": "reels",
   "zaman": "2026-12-31 12:00",
   "dosya": "medya/ozgurluk.mp4",
   "metin": "Özgürlük Heykeli eskiden yeşil değildi 🗽\n\nHeykelin dışı bakır. Bugünkü yeşil renk, bakırın havayla zamanla oluşturduğu tabaka. Videodaki kahverengi hali temsilîdir.\n\n#ÖzgürlükHeykeli #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1231-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 13:30",
+  "dosya": "medya/hikaye-1231-2.jpg",
   "durum": "bekliyor"
  },
  {
@@ -134,6 +253,34 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-1231-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 17:30",
+  "dosya": "medya/hikaye-1231-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1231-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 20:30",
+  "dosya": "medya/hikaye-1231-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-1231-5",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 22:00",
+  "dosya": "medya/hikaye-1231-5.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-0101-1",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 09:30",
+  "dosya": "medya/hikaye-0101-1.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "selfie",
   "tur": "reels",
   "zaman": "2027-01-01 12:00",
@@ -143,12 +290,40 @@
   "durum": "bekliyor"
  },
  {
+  "id": "hikaye-0101-2",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 13:30",
+  "dosya": "medya/hikaye-0101-2.jpg",
+  "durum": "bekliyor"
+ },
+ {
   "id": "kutup-ayisi",
   "tur": "reels",
   "zaman": "2027-01-01 15:00",
   "dosya": "medya/kutup-ayisi.mp4",
   "metin": "Kutup ayısının derisi aslında siyah 🐻‍❄️\n\nTüyleri saydam, derisi siyah. Bize beyaz görünmesinin nedeni tüylerin ışığı dağıtması.\n\n#KutupAyısı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-0101-3",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 17:30",
+  "dosya": "medya/hikaye-0101-3.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-0101-4",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 20:30",
+  "dosya": "medya/hikaye-0101-4.jpg",
+  "durum": "bekliyor"
+ },
+ {
+  "id": "hikaye-0101-5",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 22:00",
+  "dosya": "medya/hikaye-0101-5.jpg",
   "durum": "bekliyor"
  }
 ]
