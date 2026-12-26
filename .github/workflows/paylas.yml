@@ -2,6 +2,9 @@ name: Paylaş
 on:
   schedule:
     - cron: "4,19,34,49 5-20 * * *"   # 08.04-23.49 Türkiye saati
+  push:                             # yedek: tetik.txt değişince de çalışır
+    branches: [main]
+    paths: [tetik.txt]
   workflow_dispatch:
     inputs:
       mod:
