@@ -115,8 +115,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-27 17:30",
   "dosya": "medya/hikaye-1227b-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Japon balığı eskiden turuncu değildi!"
+  "durum": "paylaşıldı",
+  "baslik": "Japon balığı eskiden turuncu değildi!",
+  "medya_id": "18120205169147530"
  },
  {
   "id": "hikaye-1227b-4",
