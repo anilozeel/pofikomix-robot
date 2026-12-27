@@ -94,8 +94,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-27 13:30",
   "dosya": "medya/hikaye-1227b-2.jpg",
-  "durum": "deneniyor",
-  "baslik": "Kelebek dilini rulo yapar!"
+  "durum": "paylaşıldı",
+  "baslik": "Kelebek dilini rulo yapar!",
+  "medya_id": "18238194523330978"
  },
  {
   "id": "flamingo",
