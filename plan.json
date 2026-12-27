@@ -138,15 +138,23 @@
  {
   "id": "hikaye-1228-1",
   "tur": "hikaye",
-  "zaman": "2026-12-28 09:30",
+  "zaman": "2026-12-28 09:00",
   "dosya": "medya/hikaye-1228-1.jpg",
   "durum": "bekliyor",
   "baslik": "Mona Lisa'nın kaşı nerede?"
  },
  {
+  "id": "hikaye-1228-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 11:00",
+  "dosya": "medya/hikaye-1228-2.jpg",
+  "durum": "bekliyor",
+  "baslik": "Köpek balığının kemiği yok!"
+ },
+ {
   "id": "mona-lisa",
   "tur": "reels",
-  "zaman": "2026-12-28 12:30",
+  "zaman": "2026-12-28 13:00",
   "dosya": "medya/mona-lisa.mp4",
   "metin": "Mona Lisa nasıl çalındı? 🖼️\n\n1911'de Louvre'dan çalınan tablo iki yıldan uzun süre saklandı. Sence çalınmasa bu kadar ünlü olur muydu? 👇\n\n#MonaLisa #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -155,25 +163,25 @@
   "kapak": "medya/kapak-mona-lisa.jpg"
  },
  {
-  "id": "hikaye-1228-2",
-  "tur": "hikaye",
-  "zaman": "2026-12-28 13:30",
-  "dosya": "medya/hikaye-1228-2.jpg",
-  "durum": "bekliyor",
-  "baslik": "Köpek balığının kemiği yok!"
- },
- {
   "id": "hikaye-1228-3",
   "tur": "hikaye",
-  "zaman": "2026-12-28 17:30",
+  "zaman": "2026-12-28 15:00",
   "dosya": "medya/hikaye-1228-3.jpg",
   "durum": "bekliyor",
   "baslik": "Mona Lisa'yı bu adam çaldı!"
  },
  {
+  "id": "hikaye-1228-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 19:00",
+  "dosya": "medya/hikaye-1228-4.jpg",
+  "durum": "bekliyor",
+  "baslik": "Neden tek ayakta duruyor?"
+ },
+ {
   "id": "kopek-baligi",
   "tur": "reels",
-  "zaman": "2026-12-28 18:30",
+  "zaman": "2026-12-28 21:00",
   "dosya": "medya/kopek-baligi.mp4",
   "metin": "Köpek balıkları ağaçlardan daha mı eski? 🦈\n\nEn eski izler yaklaşık 450 milyon yıllık. Tarih, neyin köpek balığı sayıldığına göre değişebiliyor.\n\n#KöpekBalığı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -182,17 +190,9 @@
   "kapak": "medya/kapak-kopek-baligi.jpg"
  },
  {
-  "id": "hikaye-1228-4",
-  "tur": "hikaye",
-  "zaman": "2026-12-28 20:30",
-  "dosya": "medya/hikaye-1228-4.jpg",
-  "durum": "bekliyor",
-  "baslik": "Neden tek ayakta duruyor?"
- },
- {
   "id": "hikaye-1228-5",
   "tur": "hikaye",
-  "zaman": "2026-12-28 22:00",
+  "zaman": "2026-12-28 23:00",
   "dosya": "medya/hikaye-1228-5.jpg",
   "durum": "bekliyor",
   "baslik": "Titanik'in bir bacası farklıydı!"
@@ -200,15 +200,23 @@
  {
   "id": "hikaye-1229-1",
   "tur": "hikaye",
-  "zaman": "2026-12-29 09:30",
+  "zaman": "2026-12-29 09:00",
   "dosya": "medya/hikaye-1229-1.jpg",
   "durum": "bekliyor",
   "baslik": "Pisa Kulesi yapılırken eğildi!"
  },
  {
+  "id": "hikaye-1229-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 11:00",
+  "dosya": "medya/hikaye-1229-2.jpg",
+  "durum": "bekliyor",
+  "baslik": "Muz birazcık radyoaktif!"
+ },
+ {
   "id": "pisa",
   "tur": "reels",
-  "zaman": "2026-12-29 12:30",
+  "zaman": "2026-12-29 13:00",
   "dosya": "medya/pisa.mp4",
   "metin": "Pisa Kulesi neden yıkılmadı?\n\nKule daha yapılırken eğrilmeye başladı. Onu kurtaran, inşaatın yaklaşık 100 yıl durması oldu.\n\n#PisaKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -217,25 +225,25 @@
   "kapak": "medya/kapak-pisa.jpg"
  },
  {
-  "id": "hikaye-1229-2",
-  "tur": "hikaye",
-  "zaman": "2026-12-29 13:30",
-  "dosya": "medya/hikaye-1229-2.jpg",
-  "durum": "bekliyor",
-  "baslik": "Muz birazcık radyoaktif!"
- },
- {
   "id": "hikaye-1229-3",
   "tur": "hikaye",
-  "zaman": "2026-12-29 17:30",
+  "zaman": "2026-12-29 15:00",
   "dosya": "medya/hikaye-1229-3.jpg",
   "durum": "bekliyor",
   "baslik": "Japon balığı gözünü kapatamaz!"
  },
  {
+  "id": "hikaye-1229-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-29 19:00",
+  "dosya": "medya/hikaye-1229-4.jpg",
+  "durum": "bekliyor",
+  "baslik": "Bir kule, neredeyse 200 yıl!"
+ },
+ {
   "id": "muz",
   "tur": "reels",
-  "zaman": "2026-12-29 18:30",
+  "zaman": "2026-12-29 21:00",
   "dosya": "medya/muz.mp4",
   "metin": "Muz üzümsü meyve, peki çilek neden değil? 🍌🍓\n\nBotanikte kurallar mutfaktakinden farklı. Muz üzümsü meyve tarifine uyuyor, çilek ise uymuyor.\n\n#Muz #Çilek #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -244,17 +252,9 @@
   "kapak": "medya/kapak-muz.jpg"
  },
  {
-  "id": "hikaye-1229-4",
-  "tur": "hikaye",
-  "zaman": "2026-12-29 20:30",
-  "dosya": "medya/hikaye-1229-4.jpg",
-  "durum": "bekliyor",
-  "baslik": "Bir kule, neredeyse 200 yıl!"
- },
- {
   "id": "hikaye-1229-5",
   "tur": "hikaye",
-  "zaman": "2026-12-29 22:00",
+  "zaman": "2026-12-29 23:00",
   "dosya": "medya/hikaye-1229-5.jpg",
   "durum": "bekliyor",
   "baslik": "Çileğin üstündekiler çekirdek değil!"
@@ -262,15 +262,23 @@
  {
   "id": "hikaye-1230-1",
   "tur": "hikaye",
-  "zaman": "2026-12-30 09:30",
+  "zaman": "2026-12-30 09:00",
   "dosya": "medya/hikaye-1230-1.jpg",
   "durum": "bekliyor",
   "baslik": "Big Ben kulenin adı değil!"
  },
  {
+  "id": "hikaye-1230-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 11:00",
+  "dosya": "medya/hikaye-1230-2.jpg",
+  "durum": "bekliyor",
+  "baslik": "Kelebek kanadı pullarla kaplı!"
+ },
+ {
   "id": "big-ben",
   "tur": "reels",
-  "zaman": "2026-12-30 12:30",
+  "zaman": "2026-12-30 13:00",
   "dosya": "medya/big-ben.mp4",
   "metin": "Big Ben aslında kulenin adı değil 🕰️\n\nBig Ben, kulenin içindeki dev çanın adı. Kulenin bugünkü resmî adı ise Elizabeth Kulesi.\n\n#BigBen #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -279,25 +287,25 @@
   "kapak": "medya/kapak-big-ben.jpg"
  },
  {
-  "id": "hikaye-1230-2",
-  "tur": "hikaye",
-  "zaman": "2026-12-30 13:30",
-  "dosya": "medya/hikaye-1230-2.jpg",
-  "durum": "bekliyor",
-  "baslik": "Kelebek kanadı pullarla kaplı!"
- },
- {
   "id": "hikaye-1230-3",
   "tur": "hikaye",
-  "zaman": "2026-12-30 17:30",
+  "zaman": "2026-12-30 15:00",
   "dosya": "medya/hikaye-1230-3.jpg",
   "durum": "bekliyor",
   "baslik": "Eyfel'in boyu havaya göre değişir!"
  },
  {
+  "id": "hikaye-1230-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-30 19:00",
+  "dosya": "medya/hikaye-1230-4.jpg",
+  "durum": "bekliyor",
+  "baslik": "Penguenin dizi var!"
+ },
+ {
   "id": "kelebek",
   "tur": "reels",
-  "zaman": "2026-12-30 18:30",
+  "zaman": "2026-12-30 21:00",
   "dosya": "medya/kelebek.mp4",
   "metin": "Kelebekler ayağıyla tat alır 🦋\n\nKelebekler konduğu yaprağın tadına ayaklarıyla bakar. Dişiler yumurtalarını bırakacağı bitkiyi böyle seçer.\n\n#Kelebek #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -306,17 +314,9 @@
   "kapak": "medya/kapak-kelebek.jpg"
  },
  {
-  "id": "hikaye-1230-4",
-  "tur": "hikaye",
-  "zaman": "2026-12-30 20:30",
-  "dosya": "medya/hikaye-1230-4.jpg",
-  "durum": "bekliyor",
-  "baslik": "Penguenin dizi var!"
- },
- {
   "id": "hikaye-1230-5",
   "tur": "hikaye",
-  "zaman": "2026-12-30 22:00",
+  "zaman": "2026-12-30 23:00",
   "dosya": "medya/hikaye-1230-5.jpg",
   "durum": "bekliyor",
   "baslik": "Big Ben'in çanı çatlak!"
@@ -324,15 +324,23 @@
  {
   "id": "hikaye-1231-1",
   "tur": "hikaye",
-  "zaman": "2026-12-31 09:30",
+  "zaman": "2026-12-31 09:00",
   "dosya": "medya/hikaye-1231-1.jpg",
   "durum": "bekliyor",
   "baslik": "Özgürlük Heykeli yeşil değildi!"
  },
  {
+  "id": "hikaye-1231-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 11:00",
+  "dosya": "medya/hikaye-1231-2.jpg",
+  "durum": "bekliyor",
+  "baslik": "Penguenin ayağı neden donmaz?"
+ },
+ {
   "id": "ozgurluk",
   "tur": "reels",
-  "zaman": "2026-12-31 12:30",
+  "zaman": "2026-12-31 13:00",
   "dosya": "medya/ozgurluk.mp4",
   "metin": "Özgürlük Heykeli eskiden yeşil değildi 🗽\n\nHeykelin dışı bakır. Bugünkü yeşil renk, bakırın havayla zamanla oluşturduğu tabaka. Videodaki kahverengi hali temsilîdir.\n\n#ÖzgürlükHeykeli #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -341,25 +349,25 @@
   "kapak": "medya/kapak-ozgurluk.jpg"
  },
  {
-  "id": "hikaye-1231-2",
-  "tur": "hikaye",
-  "zaman": "2026-12-31 13:30",
-  "dosya": "medya/hikaye-1231-2.jpg",
-  "durum": "bekliyor",
-  "baslik": "Penguenin ayağı neden donmaz?"
- },
- {
   "id": "hikaye-1231-3",
   "tur": "hikaye",
-  "zaman": "2026-12-31 17:30",
+  "zaman": "2026-12-31 15:00",
   "dosya": "medya/hikaye-1231-3.jpg",
   "durum": "bekliyor",
   "baslik": "Bu taçta 25 pencere var!"
  },
  {
+  "id": "hikaye-1231-4",
+  "tur": "hikaye",
+  "zaman": "2026-12-31 19:00",
+  "dosya": "medya/hikaye-1231-4.jpg",
+  "durum": "bekliyor",
+  "baslik": "Kutup ayısı penguen yiyemez!"
+ },
+ {
   "id": "penguen",
   "tur": "reels",
-  "zaman": "2026-12-31 18:30",
+  "zaman": "2026-12-31 21:00",
   "dosya": "medya/penguen.mp4",
   "metin": "Bu penguenler birbirinden taş çalıyor 🐧\n\nBazı penguenler yuvasını taştan yapar. İyi taş az olunca komşunun yuvasından çalanlar da olur.\n\n#Penguen #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -368,17 +376,9 @@
   "kapak": "medya/kapak-penguen.jpg"
  },
  {
-  "id": "hikaye-1231-4",
-  "tur": "hikaye",
-  "zaman": "2026-12-31 20:30",
-  "dosya": "medya/hikaye-1231-4.jpg",
-  "durum": "bekliyor",
-  "baslik": "Kutup ayısı penguen yiyemez!"
- },
- {
   "id": "hikaye-1231-5",
   "tur": "hikaye",
-  "zaman": "2026-12-31 22:00",
+  "zaman": "2026-12-31 23:00",
   "dosya": "medya/hikaye-1231-5.jpg",
   "durum": "bekliyor",
   "baslik": "Eyfel iki yılda yükseldi!"
@@ -386,15 +386,23 @@
  {
   "id": "hikaye-0101-1",
   "tur": "hikaye",
-  "zaman": "2027-01-01 09:30",
+  "zaman": "2027-01-01 09:00",
   "dosya": "medya/hikaye-0101-1.jpg",
   "durum": "bekliyor",
   "baslik": "Bu selfie 1839'dan!"
  },
  {
+  "id": "hikaye-0101-2",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 11:00",
+  "dosya": "medya/hikaye-0101-2.jpg",
+  "durum": "bekliyor",
+  "baslik": "Eyfel 20 yıl sonra sökülecekti!"
+ },
+ {
   "id": "selfie",
   "tur": "reels",
-  "zaman": "2027-01-01 12:30",
+  "zaman": "2027-01-01 13:00",
   "dosya": "medya/selfie.mp4",
   "metin": "Bu selfie 1839'da çekildi 📷\n\nRobert Cornelius, 1839'da kendi fotoğrafını çekti. Bilinen en eski selfie'lerden biri sayılıyor.\n\n#Selfie #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -403,25 +411,25 @@
   "kapak": "medya/kapak-selfie.jpg"
  },
  {
-  "id": "hikaye-0101-2",
-  "tur": "hikaye",
-  "zaman": "2027-01-01 13:30",
-  "dosya": "medya/hikaye-0101-2.jpg",
-  "durum": "bekliyor",
-  "baslik": "Eyfel 20 yıl sonra sökülecekti!"
- },
- {
   "id": "hikaye-0101-3",
   "tur": "hikaye",
-  "zaman": "2027-01-01 17:30",
+  "zaman": "2027-01-01 15:00",
   "dosya": "medya/hikaye-0101-3.jpg",
   "durum": "bekliyor",
   "baslik": "Flamingo baş aşağı yemek yer!"
  },
  {
+  "id": "hikaye-0101-4",
+  "tur": "hikaye",
+  "zaman": "2027-01-01 19:00",
+  "dosya": "medya/hikaye-0101-4.jpg",
+  "durum": "bekliyor",
+  "baslik": "Bu hayvan 9 gün yüzebilir!"
+ },
+ {
   "id": "kutup-ayisi",
   "tur": "reels",
-  "zaman": "2027-01-01 18:30",
+  "zaman": "2027-01-01 21:00",
   "dosya": "medya/kutup-ayisi.mp4",
   "metin": "Kutup ayısının derisi aslında siyah 🐻‍❄️\n\nTüyleri saydam, derisi siyah. Bize beyaz görünmesinin nedeni tüylerin ışığı dağıtması.\n\n#KutupAyısı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -430,17 +438,9 @@
   "kapak": "medya/kapak-kutup-ayisi.jpg"
  },
  {
-  "id": "hikaye-0101-4",
-  "tur": "hikaye",
-  "zaman": "2027-01-01 20:30",
-  "dosya": "medya/hikaye-0101-4.jpg",
-  "durum": "bekliyor",
-  "baslik": "Bu hayvan 9 gün yüzebilir!"
- },
- {
   "id": "hikaye-0101-5",
   "tur": "hikaye",
-  "zaman": "2027-01-01 22:00",
+  "zaman": "2027-01-01 23:00",
   "dosya": "medya/hikaye-0101-5.jpg",
   "durum": "bekliyor",
   "baslik": "Muz üzümsü, çilek değil!"
@@ -449,15 +449,23 @@
   "id": "hikaye-0102-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 09:30",
+  "zaman": "2027-01-02 09:00",
   "dosya": "medya/hikaye-0102-1.jpg",
   "baslik": "Kolezyum'da yaklaşık 80 giriş vardı!"
+ },
+ {
+  "id": "hikaye-0102-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-02 11:00",
+  "dosya": "medya/hikaye-0102-2.jpg",
+  "baslik": "Zürafanın dili yarım metreye yaklaşır!"
  },
  {
   "id": "kartanesi",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 12:30",
+  "zaman": "2027-01-02 13:00",
   "dosya": "medya/kartanesi.mp4",
   "metin": "Kar tanesi neden altı köşeli? ❄️\n\nCevap suyun kendisinde gizli. Karda hiç yakından baktın mı?\n\n#KarTanesi #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -465,18 +473,10 @@
   "kapak": "medya/kapak-kartanesi.jpg"
  },
  {
-  "id": "hikaye-0102-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-02 13:30",
-  "dosya": "medya/hikaye-0102-2.jpg",
-  "baslik": "Zürafanın dili yarım metreye yaklaşır!"
- },
- {
   "id": "hikaye-0102-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 17:30",
+  "zaman": "2027-01-02 15:00",
   "dosya": "medya/hikaye-0102-3.jpg",
   "baslik": "Bir arı ömründe ne kadar bal yapar?"
  },
@@ -484,7 +484,7 @@
   "id": "kopek",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 18:30",
+  "zaman": "2027-01-02 17:00",
   "dosya": "medya/kopek.mp4",
   "metin": "Köpekler nasıl bu kadar iyi koku alır? 🐶\n\nBurnunda milyonlarca koku alıcısı var. Köpeğinin burnuna hiç yakından baktın mı?\n\n#Köpek #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -495,7 +495,7 @@
   "id": "hikaye-0102-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 20:30",
+  "zaman": "2027-01-02 19:00",
   "dosya": "medya/hikaye-0102-4.jpg",
   "baslik": "Zürafanın deseni parmak izi gibi!"
  },
@@ -503,7 +503,7 @@
   "id": "dunyadur",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 21:30",
+  "zaman": "2027-01-02 21:00",
   "dosya": "medya/dunyadur.mp4",
   "metin": "Dünya 5 saniye dursaydı ne olurdu? 🌍\n\nYer durur ama hava, deniz ve sen aynı hızla devam edersin. Sence nerede kurtulurduk?\n\n#Dünya #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -514,7 +514,7 @@
   "id": "hikaye-0102-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-02 22:00",
+  "zaman": "2027-01-02 23:00",
   "dosya": "medya/hikaye-0102-5.jpg",
   "baslik": "Bal peteği neden altıgen?"
  },
@@ -522,15 +522,23 @@
   "id": "hikaye-0103-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 09:30",
+  "zaman": "2027-01-03 09:00",
   "dosya": "medya/hikaye-0103-1.jpg",
   "baslik": "Çin Seddi tek bir duvar değil!"
+ },
+ {
+  "id": "hikaye-0103-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-03 11:00",
+  "dosya": "medya/hikaye-0103-2.jpg",
+  "baslik": "Baykuş neden sessiz uçar?"
  },
  {
   "id": "karga",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 12:30",
+  "zaman": "2027-01-03 13:00",
   "dosya": "medya/karga.mp4",
   "metin": "Kargalar yüzünü unutur mu? 🐦‍⬛\n\nOna kötü davrandıysan seni hatırlayabilir. Mahallendeki kargalarla aran nasıl?\n\n#Karga #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -538,18 +546,10 @@
   "kapak": "medya/kapak-karga.jpg"
  },
  {
-  "id": "hikaye-0103-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-03 13:30",
-  "dosya": "medya/hikaye-0103-2.jpg",
-  "baslik": "Baykuş neden sessiz uçar?"
- },
- {
   "id": "hikaye-0103-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 17:30",
+  "zaman": "2027-01-03 15:00",
   "dosya": "medya/hikaye-0103-3.jpg",
   "baslik": "Kışın günler ne zaman uzamaya başlar?"
  },
@@ -557,7 +557,7 @@
   "id": "satranc",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 18:30",
+  "zaman": "2027-01-03 17:00",
   "dosya": "medya/satranc.mp4",
   "metin": "Satrançta kaç farklı oyun mümkün? ♟️\n\nCevap, evrendeki atom sayısıyla kıyaslanıyor. Sen satrançta iyi misin?\n\n#Satranç #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -568,7 +568,7 @@
   "id": "hikaye-0103-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 20:30",
+  "zaman": "2027-01-03 19:00",
   "dosya": "medya/hikaye-0103-4.jpg",
   "baslik": "Çin Seddi'nin harcında pirinç var!"
  },
@@ -576,7 +576,7 @@
   "id": "kolezyum",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 21:30",
+  "zaman": "2027-01-03 21:00",
   "dosya": "medya/kolezyum.mp4",
   "metin": "Kolezyum'un çatısı mı vardı? 🏟️\n\nElli bin kişilik bir arena, dev bir gölgelik ve onu açan denizciler. Bugünkü statlara benziyor mu?\n\n#Kolezyum #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -587,7 +587,7 @@
   "id": "hikaye-0103-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-03 22:00",
+  "zaman": "2027-01-03 23:00",
   "dosya": "medya/hikaye-0103-5.jpg",
   "baslik": "Baykuşun kulakları aynı hizada değil!"
  },
@@ -595,15 +595,23 @@
   "id": "hikaye-0104-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 09:30",
+  "zaman": "2027-01-04 09:00",
   "dosya": "medya/hikaye-0104-1.jpg",
   "baslik": "Machu Picchu bulutların arasında!"
+ },
+ {
+  "id": "hikaye-0104-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-04 11:00",
+  "dosya": "medya/hikaye-0104-2.jpg",
+  "baslik": "Filler kulaklarıyla serinler!"
  },
  {
   "id": "aycicegi",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 12:30",
+  "zaman": "2027-01-04 13:00",
   "dosya": "medya/aycicegi.mp4",
   "metin": "Ayçiçeği güneşi hep takip eder mi? 🌻\n\nHepimiz öyle sanıyoruz ama bir yaştan sonra bırakıyor.\n\n#Ayçiçeği #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -611,18 +619,10 @@
   "kapak": "medya/kapak-aycicegi.jpg"
  },
  {
-  "id": "hikaye-0104-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-04 13:30",
-  "dosya": "medya/hikaye-0104-2.jpg",
-  "baslik": "Filler kulaklarıyla serinler!"
- },
- {
   "id": "hikaye-0104-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 17:30",
+  "zaman": "2027-01-04 15:00",
   "dosya": "medya/hikaye-0104-3.jpg",
   "baslik": "Domates aslında bir meyve!"
  },
@@ -630,7 +630,7 @@
   "id": "koala",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 18:30",
+  "zaman": "2027-01-04 17:00",
   "dosya": "medya/koala.mp4",
   "metin": "Kimin parmak izi bizimkine benzer? 🐨\n\nMikroskopla bile karıştırılabiliyor. Üstelik yakın akrabamız değil.\n\n#Koala #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -641,7 +641,7 @@
   "id": "hikaye-0104-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 20:30",
+  "zaman": "2027-01-04 19:00",
   "dosya": "medya/hikaye-0104-4.jpg",
   "baslik": "Fil suyu hortumuyla içmez!"
  },
@@ -649,7 +649,7 @@
   "id": "gunesyok",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 21:30",
+  "zaman": "2027-01-04 21:00",
   "dosya": "medya/gunesyok.mp4",
   "metin": "Güneş bir anda kaybolsaydı? ☀️\n\nSon ışık yola çıktı bile. Sen fark ettiğinde her şey çoktan bitmiş olurdu.\n\n#Güneş #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -660,7 +660,7 @@
   "id": "hikaye-0104-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-04 22:00",
+  "zaman": "2027-01-04 23:00",
   "dosya": "medya/hikaye-0104-5.jpg",
   "baslik": "İlk ketçapta domates yoktu!"
  },
@@ -668,15 +668,23 @@
   "id": "hikaye-0105-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 09:30",
+  "zaman": "2027-01-05 09:00",
   "dosya": "medya/hikaye-0105-1.jpg",
   "baslik": "Stonehenge güneşe göre dizilmiş!"
+ },
+ {
+  "id": "hikaye-0105-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-05 11:00",
+  "dosya": "medya/hikaye-0105-2.jpg",
+  "baslik": "Devenin üç göz kapağı var!"
  },
  {
   "id": "timsah",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 12:30",
+  "zaman": "2027-01-05 13:00",
   "dosya": "medya/timsah.mp4",
   "metin": "Timsah dilini çıkarabilir mi? 🐊\n\nÇenesi çok güçlü ama iki zayıf noktası var. Yine de sakın deneme!\n\n#Timsah #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -684,18 +692,10 @@
   "kapak": "medya/kapak-timsah.jpg"
  },
  {
-  "id": "hikaye-0105-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-05 13:30",
-  "dosya": "medya/hikaye-0105-2.jpg",
-  "baslik": "Devenin üç göz kapağı var!"
- },
- {
   "id": "hikaye-0105-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 17:30",
+  "zaman": "2027-01-05 15:00",
   "dosya": "medya/hikaye-0105-3.jpg",
   "baslik": "Havuç gece görüşü kazandırmaz!"
  },
@@ -703,7 +703,7 @@
   "id": "buz",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 18:30",
+  "zaman": "2027-01-05 17:00",
   "dosya": "medya/buz.mp4",
   "metin": "Göl neden üstten donar? 🧊\n\nBalıkların kışı atlatmasının sırrı, buzun suda yüzmesi.\n\n#Buz #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -714,7 +714,7 @@
   "id": "hikaye-0105-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 20:30",
+  "zaman": "2027-01-05 19:00",
   "dosya": "medya/hikaye-0105-4.jpg",
   "baslik": "Stonehenge piramitten eski olabilir!"
  },
@@ -722,7 +722,7 @@
   "id": "cinseddi",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 21:30",
+  "zaman": "2027-01-05 21:00",
   "dosya": "medya/cinseddi.mp4",
   "metin": "Çin Seddi uzaydan görünür mü? 🧱\n\nHepimiz duyduk ama doğru mu? Bir astronotun cevabı videoda.\n\n#ÇinSeddi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -733,7 +733,7 @@
   "id": "hikaye-0105-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-05 22:00",
+  "zaman": "2027-01-05 23:00",
   "dosya": "medya/hikaye-0105-5.jpg",
   "baslik": "Deve dakikalar içinde 100 litre su içebilir!"
  },
@@ -741,15 +741,23 @@
   "id": "hikaye-0106-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 09:30",
+  "zaman": "2027-01-06 09:00",
   "dosya": "medya/hikaye-0106-1.jpg",
   "baslik": "Paskalya Adası'nın adı nereden geliyor?"
+ },
+ {
+  "id": "hikaye-0106-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-06 11:00",
+  "dosya": "medya/hikaye-0106-2.jpg",
+  "baslik": "Zebranın derisi siyah!"
  },
  {
   "id": "kurbaga",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 12:30",
+  "zaman": "2027-01-06 13:00",
   "dosya": "medya/kurbaga.mp4",
   "metin": "Donup sonra uyanan kurbağa olur mu? 🐸\n\nKalbi duruyor, nefes almıyor, sonra ilkbahar geliyor.\n\n#Kurbağa #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -757,18 +765,10 @@
   "kapak": "medya/kapak-kurbaga.jpg"
  },
  {
-  "id": "hikaye-0106-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-06 13:30",
-  "dosya": "medya/hikaye-0106-2.jpg",
-  "baslik": "Zebranın derisi siyah!"
- },
- {
   "id": "hikaye-0106-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 17:30",
+  "zaman": "2027-01-06 15:00",
   "dosya": "medya/hikaye-0106-3.jpg",
   "baslik": "Yıldırım ne kadar uzakta?"
  },
@@ -776,7 +776,7 @@
   "id": "kalem",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 18:30",
+  "zaman": "2027-01-06 17:00",
   "dosya": "medya/kalem.mp4",
   "metin": "Kurşun kalemde kurşun var mı? ✏️\n\nAdında var, içinde yok! İsim eski bir yanılgıdan kalma. Sen hangi ucu kullanıyorsun?\n\n#KurşunKalem #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -787,7 +787,7 @@
   "id": "hikaye-0106-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 20:30",
+  "zaman": "2027-01-06 19:00",
   "dosya": "medya/hikaye-0106-4.jpg",
   "baslik": "Bu heykellerin gözleri de vardı!"
  },
@@ -795,7 +795,7 @@
   "id": "ziplama",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 21:30",
+  "zaman": "2027-01-06 21:00",
   "dosya": "medya/ziplama.mp4",
   "metin": "Herkes aynı anda zıplasa ne olur? 🦘\n\nSekiz milyar kişi, tek bir zıplayış. Cevap tahmin ettiğinden çok daha küçük.\n\n#Dünya #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -806,7 +806,7 @@
   "id": "hikaye-0106-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-06 22:00",
+  "zaman": "2027-01-06 23:00",
   "dosya": "medya/hikaye-0106-5.jpg",
   "baslik": "Her zebranın çizgisi farklı!"
  },
@@ -814,15 +814,23 @@
   "id": "hikaye-0107-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 09:30",
+  "zaman": "2027-01-07 09:00",
   "dosya": "medya/hikaye-0107-1.jpg",
   "baslik": "Hiyeroglifler hem resim hem ses!"
+ },
+ {
+  "id": "hikaye-0107-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-07 11:00",
+  "dosya": "medya/hikaye-0107-2.jpg",
+  "baslik": "Kaplumbağalar dinozorlarla yaşadı!"
  },
  {
   "id": "bukalemun",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 12:30",
+  "zaman": "2027-01-07 13:00",
   "dosya": "medya/bukalemun.mp4",
   "metin": "Bukalemun neden renk değiştirir? 🦎\n\nSaklanmak için sanıyoruz ama asıl sebep başka. Senin ruh hâlin bugün hangi renk?\n\n#Bukalemun #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -830,18 +838,10 @@
   "kapak": "medya/kapak-bukalemun.jpg"
  },
  {
-  "id": "hikaye-0107-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-07 13:30",
-  "dosya": "medya/hikaye-0107-2.jpg",
-  "baslik": "Kaplumbağalar dinozorlarla yaşadı!"
- },
- {
   "id": "hikaye-0107-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 17:30",
+  "zaman": "2027-01-07 15:00",
   "dosya": "medya/hikaye-0107-3.jpg",
   "baslik": "Güneyde de kutup ışığı var!"
  },
@@ -849,7 +849,7 @@
   "id": "bambu",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 18:30",
+  "zaman": "2027-01-07 17:00",
   "dosya": "medya/bambu.mp4",
   "metin": "En hızlı büyüyen bitki hangisi? 🎋\n\nBir günde ne kadar uzayabildiğini tahmin et. Üstelik o bir ağaç değil!\n\n#Bambu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -860,7 +860,7 @@
   "id": "hikaye-0107-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 20:30",
+  "zaman": "2027-01-07 19:00",
   "dosya": "medya/hikaye-0107-4.jpg",
   "baslik": "Kaplumbağanın dişi yok!"
  },
@@ -868,7 +868,7 @@
   "id": "stonehenge",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 21:30",
+  "zaman": "2027-01-07 21:00",
   "dosya": "medya/stonehenge.mp4",
   "metin": "Stonehenge'in taşları nereden geldi? 🪨\n\nTonlarca taş, yüzlerce kilometre yol. Nasıl taşındığı hâlâ tartışılıyor. Senin tahminin ne?\n\n#Stonehenge #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -879,7 +879,7 @@
   "id": "hikaye-0107-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-07 22:00",
+  "zaman": "2027-01-07 23:00",
   "dosya": "medya/hikaye-0107-5.jpg",
   "baslik": "Kutup ışıkları gündüz de olur!"
  },
@@ -887,15 +887,23 @@
   "id": "hikaye-0108-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 09:30",
+  "zaman": "2027-01-08 09:00",
   "dosya": "medya/hikaye-0108-1.jpg",
   "baslik": "Wright kardeşler bisikletçiydi!"
+ },
+ {
+  "id": "hikaye-0108-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-08 11:00",
+  "dosya": "medya/hikaye-0108-2.jpg",
+  "baslik": "Deniz atının midesi yok!"
  },
  {
   "id": "denizati",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 12:30",
+  "zaman": "2027-01-08 13:00",
   "dosya": "medya/denizati.mp4",
   "metin": "Hangi baba hamile kalır? 🌊\n\nDoğadaki en fedakâr babalardan biri. Sence ödülü hak ediyor mu?\n\n#DenizAtı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -903,18 +911,10 @@
   "kapak": "medya/kapak-denizati.jpg"
  },
  {
-  "id": "hikaye-0108-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-08 13:30",
-  "dosya": "medya/hikaye-0108-2.jpg",
-  "baslik": "Deniz atının midesi yok!"
- },
- {
   "id": "hikaye-0108-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 17:30",
+  "zaman": "2027-01-08 15:00",
   "dosya": "medya/hikaye-0108-3.jpg",
   "baslik": "Çift gökkuşağının renkleri ters!"
  },
@@ -922,7 +922,7 @@
   "id": "gokkusagi",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 18:30",
+  "zaman": "2027-01-08 17:00",
   "dosya": "medya/gokkusagi.mp4",
   "metin": "Gökkuşağının altı nerede? 🌈\n\nBiz yarısını görüyoruz. Diğer yarısı nerede? Hiç tam bir gökkuşağı gördün mü?\n\n#Gökkuşağı #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -933,7 +933,7 @@
   "id": "hikaye-0108-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 20:30",
+  "zaman": "2027-01-08 19:00",
   "dosya": "medya/hikaye-0108-4.jpg",
   "baslik": "İlk uçaktan Ay'a 66 yıl!"
  },
@@ -941,7 +941,7 @@
   "id": "insansiz",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 21:30",
+  "zaman": "2027-01-08 21:00",
   "dosya": "medya/insansiz.mp4",
   "metin": "İnsanlar bir anda yok olsaydı? 🏙️\n\nŞehirler sandığımızdan hızlı teslim olurdu. İlk darbe yerin altından gelirdi.\n\n#İnsan #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -952,7 +952,7 @@
   "id": "hikaye-0108-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-08 22:00",
+  "zaman": "2027-01-08 23:00",
   "dosya": "medya/hikaye-0108-5.jpg",
   "baslik": "Deniz atı da bir balık!"
  },
@@ -960,15 +960,23 @@
   "id": "hikaye-0109-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 09:30",
+  "zaman": "2027-01-09 09:00",
   "dosya": "medya/hikaye-0109-1.jpg",
   "baslik": "Golden Gate adını renginden almadı!"
+ },
+ {
+  "id": "hikaye-0109-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-09 11:00",
+  "dosya": "medya/hikaye-0109-2.jpg",
+  "baslik": "Arının beş gözü var!"
  },
  {
   "id": "ari",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 12:30",
+  "zaman": "2027-01-09 13:00",
   "dosya": "medya/ari.mp4",
   "metin": "Arılar birbirine nasıl yol tarif eder? 🐝\n\nHarita yok, konuşma yok. Sadece dans var. Bunu çözen bilim insanı Nobel aldı.\n\n#Arı #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -976,18 +984,10 @@
   "kapak": "medya/kapak-ari.jpg"
  },
  {
-  "id": "hikaye-0109-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-09 13:30",
-  "dosya": "medya/hikaye-0109-2.jpg",
-  "baslik": "Arının beş gözü var!"
- },
- {
   "id": "hikaye-0109-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 17:30",
+  "zaman": "2027-01-09 15:00",
   "dosya": "medya/hikaye-0109-3.jpg",
   "baslik": "Deniz neden mavi?"
  },
@@ -995,7 +995,7 @@
   "id": "deniz",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 18:30",
+  "zaman": "2027-01-09 17:00",
   "dosya": "medya/deniz.mp4",
   "metin": "Deniz neden tuzlu? 🌊\n\nTuzun büyük kısmı nereden geliyor? Cevap ayağımızın altında olabilir.\n\n#Deniz #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1006,7 +1006,7 @@
   "id": "hikaye-0109-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 20:30",
+  "zaman": "2027-01-09 19:00",
   "dosya": "medya/hikaye-0109-4.jpg",
   "baslik": "Bal arısı kırmızıyı göremez!"
  },
@@ -1014,7 +1014,7 @@
   "id": "moai",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 21:30",
+  "zaman": "2027-01-09 21:00",
   "dosya": "medya/moai.mp4",
   "metin": "Dev kafaların bedeni var mı? 🗿\n\nFotoğraflarda sadece kafalarını görüyoruz. Peki toprağın altında ne var?\n\n#PaskalyaAdası #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1025,7 +1025,7 @@
   "id": "hikaye-0109-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-09 22:00",
+  "zaman": "2027-01-09 23:00",
   "dosya": "medya/hikaye-0109-5.jpg",
   "baslik": "Karadeniz Akdeniz'den az tuzlu!"
  },
@@ -1033,15 +1033,23 @@
   "id": "hikaye-0110-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 09:30",
+  "zaman": "2027-01-10 09:00",
   "dosya": "medya/hikaye-0110-1.jpg",
   "baslik": "Sfenks tek parça kayadan!"
+ },
+ {
+  "id": "hikaye-0110-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-10 11:00",
+  "dosya": "medya/hikaye-0110-2.jpg",
+  "baslik": "Tembel hayvanın tüyünde yosun var!"
  },
  {
   "id": "tembel",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 12:30",
+  "zaman": "2027-01-10 13:00",
   "dosya": "medya/tembel.mp4",
   "metin": "Tembel hayvan ağaçtan neden iner? 🦥\n\nHaftada bir kez, büyük bir riski göze alarak iniyor. Sebebi seni güldürebilir.\n\n#TembelHayvan #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1049,18 +1057,10 @@
   "kapak": "medya/kapak-tembel.jpg"
  },
  {
-  "id": "hikaye-0110-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-10 13:30",
-  "dosya": "medya/hikaye-0110-2.jpg",
-  "baslik": "Tembel hayvanın tüyünde yosun var!"
- },
- {
   "id": "hikaye-0110-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 17:30",
+  "zaman": "2027-01-10 15:00",
   "dosya": "medya/hikaye-0110-3.jpg",
   "baslik": "Açık kavrulmuş kahve zayıf değildir!"
  },
@@ -1068,7 +1068,7 @@
   "id": "kahve",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 18:30",
+  "zaman": "2027-01-10 17:00",
   "dosya": "medya/kahve.mp4",
   "metin": "Kahve çekirdeği aslında ne? ☕\n\nÇekirdek diyoruz ama aslında başka bir şey. Sen günde kaç fincan içiyorsun?\n\n#Kahve #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1079,7 +1079,7 @@
   "id": "hikaye-0110-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 20:30",
+  "zaman": "2027-01-10 19:00",
   "dosya": "medya/hikaye-0110-4.jpg",
   "baslik": "Sfenks'in sakalı da vardı!"
  },
@@ -1087,7 +1087,7 @@
   "id": "tunel",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 21:30",
+  "zaman": "2027-01-10 21:00",
   "dosya": "medya/tunel.mp4",
   "metin": "Dünya'nın içinden atlasaydın? 🕳️\n\nHava direnci olmasa öbür uca varman bir dizi bölümünden kısa sürerdi. Sonra ne olurdu?\n\n#Dünya #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1098,7 +1098,7 @@
   "id": "hikaye-0110-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-10 22:00",
+  "zaman": "2027-01-10 23:00",
   "dosya": "medya/hikaye-0110-5.jpg",
   "baslik": "Tembel hayvan iyi yüzer!"
  },
@@ -1106,15 +1106,23 @@
   "id": "hikaye-0111-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 09:30",
+  "zaman": "2027-01-11 09:00",
   "dosya": "medya/hikaye-0111-1.jpg",
   "baslik": "Ayasofya'nın kubbesi bir kez çöktü!"
+ },
+ {
+  "id": "hikaye-0111-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-11 11:00",
+  "dosya": "medya/hikaye-0111-2.jpg",
+  "baslik": "Kanguru geri geri zıplayamaz!"
  },
  {
   "id": "kanguru",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 12:30",
+  "zaman": "2027-01-11 13:00",
   "dosya": "medya/kanguru.mp4",
   "metin": "Yeni doğan kanguru ne kadar? 🦘\n\nKoca kanguru hayata minicik başlıyor. Ne kadar olduğunu tahmin et.\n\n#Kanguru #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1122,18 +1130,10 @@
   "kapak": "medya/kapak-kanguru.jpg"
  },
  {
-  "id": "hikaye-0111-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-11 13:30",
-  "dosya": "medya/hikaye-0111-2.jpg",
-  "baslik": "Kanguru geri geri zıplayamaz!"
- },
- {
   "id": "hikaye-0111-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 17:30",
+  "zaman": "2027-01-11 15:00",
   "dosya": "medya/hikaye-0111-3.jpg",
   "baslik": "Safran da elle toplanır!"
  },
@@ -1141,7 +1141,7 @@
   "id": "ucakcami",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 18:30",
+  "zaman": "2027-01-11 17:00",
   "dosya": "medya/ucakcami.mp4",
   "metin": "Uçak camları neden yuvarlak? 🪟\n\nTatlı bir tasarım değil, acı bir ders. Uçarken camın kenarına bir daha bak.\n\n#Uçak #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1152,7 +1152,7 @@
   "id": "hikaye-0111-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 20:30",
+  "zaman": "2027-01-11 19:00",
   "dosya": "medya/hikaye-0111-4.jpg",
   "baslik": "Ayasofya'da Viking yazısı var!"
  },
@@ -1160,7 +1160,7 @@
   "id": "machu",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 21:30",
+  "zaman": "2027-01-11 21:00",
   "dosya": "medya/machu.mp4",
   "metin": "Machu Picchu'nun taşları nasıl duruyor? ⛰️\n\nHarç yok, ama yüzyıllardır ayakta. Sence bugün böyle bir duvar yapılabilir mi?\n\n#MachuPicchu #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1171,7 +1171,7 @@
   "id": "hikaye-0111-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-11 22:00",
+  "zaman": "2027-01-11 23:00",
   "dosya": "medya/hikaye-0111-5.jpg",
   "baslik": "Kanguru kuyruğunu bacak gibi kullanır!"
  },
@@ -1179,15 +1179,23 @@
   "id": "hikaye-0112-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 09:30",
+  "zaman": "2027-01-12 09:00",
   "dosya": "medya/hikaye-0112-1.jpg",
   "baslik": "Pompeii'de yaya geçidi vardı!"
+ },
+ {
+  "id": "hikaye-0112-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-12 11:00",
+  "dosya": "medya/hikaye-0112-2.jpg",
+  "baslik": "Deniz samurunun kürkü rekor kırar!"
  },
  {
   "id": "susamuru",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 12:30",
+  "zaman": "2027-01-12 13:00",
   "dosya": "medya/susamuru.mp4",
   "metin": "Deniz samurları neden el ele tutuşur? 🦦\n\nUyurken birbirlerini kaybetmemek için buldukları yol çok tatlı.\n\n#SuSamuru #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1195,18 +1203,10 @@
   "kapak": "medya/kapak-susamuru.jpg"
  },
  {
-  "id": "hikaye-0112-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-12 13:30",
-  "dosya": "medya/hikaye-0112-2.jpg",
-  "baslik": "Deniz samurunun kürkü rekor kırar!"
- },
- {
   "id": "hikaye-0112-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 17:30",
+  "zaman": "2027-01-12 15:00",
   "dosya": "medya/hikaye-0112-3.jpg",
   "baslik": "Sahra bir zamanlar yeşildi!"
  },
@@ -1214,7 +1214,7 @@
   "id": "sahra",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 18:30",
+  "zaman": "2027-01-12 17:00",
   "dosya": "medya/sahra.mp4",
   "metin": "Çöl, ormanı besler mi? 🏜️\n\nDünyanın en ünlü çölü ile en büyük yağmur ormanı arasında gizli bir bağ var.\n\n#SahraÇölü #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1225,7 +1225,7 @@
   "id": "hikaye-0112-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 20:30",
+  "zaman": "2027-01-12 19:00",
   "dosya": "medya/hikaye-0112-4.jpg",
   "baslik": "Pompeii'nin büyük bölümü kazıldı ama!"
  },
@@ -1233,7 +1233,7 @@
   "id": "ayyok",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 21:30",
+  "zaman": "2027-01-12 21:00",
   "dosya": "medya/ayyok.mp4",
   "metin": "Ay bir gecede yok olsaydı? 🌙\n\nSadece geceler değişmezdi. Denizler, mevsimler, hepsi ona bağlı.\n\n#Ay #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1244,7 +1244,7 @@
   "id": "hikaye-0112-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-12 22:00",
+  "zaman": "2027-01-12 23:00",
   "dosya": "medya/hikaye-0112-5.jpg",
   "baslik": "Deniz samuru alet kullanır!"
  },
@@ -1252,15 +1252,23 @@
   "id": "hikaye-0113-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 09:30",
+  "zaman": "2027-01-13 09:00",
   "dosya": "medya/hikaye-0113-1.jpg",
   "baslik": "Hezarfen gerçekten uçtu mu?"
+ },
+ {
+  "id": "hikaye-0113-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-13 11:00",
+  "dosya": "medya/hikaye-0113-2.jpg",
+  "baslik": "En küçük kuş bir arı kadar!"
  },
  {
   "id": "sinekkusu",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 12:30",
+  "zaman": "2027-01-13 13:00",
   "dosya": "medya/sinekkusu.mp4",
   "metin": "Hangi kuş geri geri uçar? 🐦\n\nHavada asılı kalıyor, hatta geriye uçuyor. Kalbi dakikada kaç kez atıyor, tahmin et.\n\n#SinekKuşu #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1268,18 +1276,10 @@
   "kapak": "medya/kapak-sinekkusu.jpg"
  },
  {
-  "id": "hikaye-0113-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-13 13:30",
-  "dosya": "medya/hikaye-0113-2.jpg",
-  "baslik": "En küçük kuş bir arı kadar!"
- },
- {
   "id": "hikaye-0113-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 17:30",
+  "zaman": "2027-01-13 15:00",
   "dosya": "medya/hikaye-0113-3.jpg",
   "baslik": "Antarktika'nın yerlisi yok!"
  },
@@ -1287,7 +1287,7 @@
   "id": "antarktika",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 18:30",
+  "zaman": "2027-01-13 17:00",
   "dosya": "medya/antarktika.mp4",
   "metin": "Dünyanın en büyük çölü nerede? ❄️\n\nSahra diyorsan bir daha düşün. Çöl olmak için sıcak olmak gerekmiyor.\n\n#Antarktika #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1298,7 +1298,7 @@
   "id": "hikaye-0113-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 20:30",
+  "zaman": "2027-01-13 19:00",
   "dosya": "medya/hikaye-0113-4.jpg",
   "baslik": "Sinek kuşu geceleri kendini kısar!"
  },
@@ -1306,7 +1306,7 @@
   "id": "ucakuzay",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 21:30",
+  "zaman": "2027-01-13 21:00",
   "dosya": "medya/ucakuzay.mp4",
   "metin": "Yolcu uçağı uzaya çıkabilir mi? ✈️\n\nPencereden uzaya çok yakın gibi görünüyor. Peki gerçekte ne kadar yakınız?\n\n#Uçak #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1317,7 +1317,7 @@
   "id": "hikaye-0113-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-13 22:00",
+  "zaman": "2027-01-13 23:00",
   "dosya": "medya/hikaye-0113-5.jpg",
   "baslik": "Dünyanın en soğuk yeri burada!"
  },
@@ -1325,15 +1325,23 @@
   "id": "hikaye-0114-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 09:30",
+  "zaman": "2027-01-14 09:00",
   "dosya": "medya/hikaye-0114-1.jpg",
   "baslik": "Efes bir liman şehriydi!"
+ },
+ {
+  "id": "hikaye-0114-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-14 11:00",
+  "dosya": "medya/hikaye-0114-2.jpg",
+  "baslik": "Kedinin burnu desen desen!"
  },
  {
   "id": "karinca",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 12:30",
+  "zaman": "2027-01-14 13:00",
   "dosya": "medya/karinca.mp4",
   "metin": "Karınca nasıl nefes alır? 🐜\n\nAkciğeri yok, kulağı da yok. Peki nasıl yaşıyor?\n\n#Karınca #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1341,18 +1349,10 @@
   "kapak": "medya/kapak-karinca.jpg"
  },
  {
-  "id": "hikaye-0114-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-14 13:30",
-  "dosya": "medya/hikaye-0114-2.jpg",
-  "baslik": "Kedinin burnu desen desen!"
- },
- {
   "id": "hikaye-0114-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 17:30",
+  "zaman": "2027-01-14 15:00",
   "dosya": "medya/hikaye-0114-3.jpg",
   "baslik": "Dünyanın yedi harikasından biri buradaydı!"
  },
@@ -1360,7 +1360,7 @@
   "id": "kedi",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 18:30",
+  "zaman": "2027-01-14 17:00",
   "dosya": "medya/kedi.mp4",
   "metin": "Kediler tatlıyı neden sevmez? 🐱\n\nDondurmana göz dikmesinin sebebi şeker değil. Senin kedin en çok neyi seviyor?\n\n#Kedi #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1371,7 +1371,7 @@
   "id": "hikaye-0114-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 20:30",
+  "zaman": "2027-01-14 19:00",
   "dosya": "medya/hikaye-0114-4.jpg",
   "baslik": "Karıncalar neden sıra hâlinde yürür?"
  },
@@ -1379,7 +1379,7 @@
   "id": "mariana",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 21:30",
+  "zaman": "2027-01-14 21:00",
   "dosya": "medya/mariana.mp4",
   "metin": "Okyanusun en dibinde ne var? 🌊\n\nEverest'in bile sığdığı bir çukur. Dibinde bulunan şey ise tanıdık.\n\n#Okyanus #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1390,7 +1390,7 @@
   "id": "hikaye-0114-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-14 22:00",
+  "zaman": "2027-01-14 23:00",
   "dosya": "medya/hikaye-0114-5.jpg",
   "baslik": "Kediler günün çoğunda uyur!"
  },
@@ -1398,15 +1398,23 @@
   "id": "hikaye-0115-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 09:30",
+  "zaman": "2027-01-15 09:00",
   "dosya": "medya/hikaye-0115-1.jpg",
   "baslik": "Peribacaları nasıl oluştu?"
+ },
+ {
+  "id": "hikaye-0115-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-15 11:00",
+  "dosya": "medya/hikaye-0115-2.jpg",
+  "baslik": "Bukalemunun gözleri ayrı ayrı döner!"
  },
  {
   "id": "kaplumbaga",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 12:30",
+  "zaman": "2027-01-15 13:00",
   "dosya": "medya/kaplumbaga.mp4",
   "metin": "Kaplumbağa kabuğundan çıkabilir mi? 🐢\n\nÇizgi filmler bizi kandırmış olabilir. Kabuk aslında ne?\n\n#Kaplumbağa #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1414,18 +1422,10 @@
   "kapak": "medya/kapak-kaplumbaga.jpg"
  },
  {
-  "id": "hikaye-0115-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-15 13:30",
-  "dosya": "medya/hikaye-0115-2.jpg",
-  "baslik": "Bukalemunun gözleri ayrı ayrı döner!"
- },
- {
   "id": "hikaye-0115-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 17:30",
+  "zaman": "2027-01-15 15:00",
   "dosya": "medya/hikaye-0115-3.jpg",
   "baslik": "Satrançta vezir eskiden çok zayıftı!"
  },
@@ -1433,7 +1433,7 @@
   "id": "gunes",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 18:30",
+  "zaman": "2027-01-15 17:00",
   "dosya": "medya/gunes.mp4",
   "metin": "Dünya Güneş'e en çok ne zaman yaklaşır? ☀️\n\nCevap yaz değil! Peki o zaman kışın neden üşüyoruz?\n\n#Dünya #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1444,7 +1444,7 @@
   "id": "hikaye-0115-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 20:30",
+  "zaman": "2027-01-15 19:00",
   "dosya": "medya/hikaye-0115-4.jpg",
   "baslik": "Bukalemunun dili boyundan uzun!"
  },
@@ -1452,7 +1452,7 @@
   "id": "buzullar",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 21:30",
+  "zaman": "2027-01-15 21:00",
   "dosya": "medya/buzullar.mp4",
   "metin": "Bütün buzlar erise ne olurdu? 🧊\n\nYetmiş metre kulağa az geliyor. Bir de şehrinin haritasına bak.\n\n#Buzul #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1463,7 +1463,7 @@
   "id": "hikaye-0115-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-15 22:00",
+  "zaman": "2027-01-15 23:00",
   "dosya": "medya/hikaye-0115-5.jpg",
   "baslik": "Şah mat ne demek?"
  },
@@ -1471,15 +1471,23 @@
   "id": "hikaye-0116-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 09:30",
+  "zaman": "2027-01-16 09:00",
   "dosya": "medya/hikaye-0116-1.jpg",
   "baslik": "Van Gogh 10 yılda 2000'den fazla eser yaptı!"
+ },
+ {
+  "id": "hikaye-0116-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-16 11:00",
+  "dosya": "medya/hikaye-0116-2.jpg",
+  "baslik": "Kargalar alet yapar!"
  },
  {
   "id": "baykus",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 12:30",
+  "zaman": "2027-01-16 13:00",
   "dosya": "medya/baykus.mp4",
   "metin": "Baykuş neden kafasını çevirir? 🦉\n\nGözlerini oynatamıyor, o yüzden bambaşka bir yol bulmuş. Kaç derece dönebildiğini tahmin et.\n\n#Baykuş #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1487,18 +1495,10 @@
   "kapak": "medya/kapak-baykus.jpg"
  },
  {
-  "id": "hikaye-0116-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-16 13:30",
-  "dosya": "medya/hikaye-0116-2.jpg",
-  "baslik": "Kargalar alet yapar!"
- },
- {
   "id": "hikaye-0116-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 17:30",
+  "zaman": "2027-01-16 15:00",
   "dosya": "medya/hikaye-0116-3.jpg",
   "baslik": "Grafit ile elmas aynı elementten!"
  },
@@ -1506,7 +1506,7 @@
   "id": "yildirim",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 18:30",
+  "zaman": "2027-01-16 17:00",
   "dosya": "medya/yildirim.mp4",
   "metin": "Yıldırım ne kadar sıcak? ⚡\n\nGüneş'in yüzeyiyle yarışıyor. Kaç derece olduğunu tahmin et, sonra izle.\n\n#Yıldırım #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1517,7 +1517,7 @@
   "id": "hikaye-0116-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 20:30",
+  "zaman": "2027-01-16 19:00",
   "dosya": "medya/hikaye-0116-4.jpg",
   "baslik": "Van Gogh neden kendini çizdi?"
  },
@@ -1525,7 +1525,7 @@
   "id": "sfenks",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 21:30",
+  "zaman": "2027-01-16 21:00",
   "dosya": "medya/sfenks.mp4",
   "metin": "Sfenks'in burnunu kim kırdı? 🦁\n\nNapolyon mu? Eski çizimler başka bir şey söylüyor. Sence sebebi neydi?\n\n#Sfenks #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1536,7 +1536,7 @@
   "id": "hikaye-0116-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-16 22:00",
+  "zaman": "2027-01-16 23:00",
   "dosya": "medya/hikaye-0116-5.jpg",
   "baslik": "Kargalar ölülerinin başında toplanır!"
  },
@@ -1544,15 +1544,23 @@
   "id": "hikaye-0117-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 09:30",
+  "zaman": "2027-01-17 09:00",
   "dosya": "medya/hikaye-0117-1.jpg",
   "baslik": "Eski fotoğraflarda neden gülmüyorlar?"
+ },
+ {
+  "id": "hikaye-0117-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-17 11:00",
+  "dosya": "medya/hikaye-0117-2.jpg",
+  "baslik": "Kar aslında beyaz değil!"
  },
  {
   "id": "zurafa",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 12:30",
+  "zaman": "2027-01-17 13:00",
   "dosya": "medya/zurafa.mp4",
   "metin": "Zürafanın boynunda kaç kemik var? 🦒\n\nBoynu metrelerce uzun ama kemik sayısı seni şaşırtabilir. Sayıyı tahmin et, sonra izle.\n\n#Zürafa #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1560,18 +1568,10 @@
   "kapak": "medya/kapak-zurafa.jpg"
  },
  {
-  "id": "hikaye-0117-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-17 13:30",
-  "dosya": "medya/hikaye-0117-2.jpg",
-  "baslik": "Kar aslında beyaz değil!"
- },
- {
   "id": "hikaye-0117-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 17:30",
+  "zaman": "2027-01-17 15:00",
   "dosya": "medya/hikaye-0117-3.jpg",
   "baslik": "Koala ayı değildir!"
  },
@@ -1579,7 +1579,7 @@
   "id": "ketcap",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 18:30",
+  "zaman": "2027-01-17 17:00",
   "dosya": "medya/ketcap.mp4",
   "metin": "Domates bir zamanlar ilaç mıydı? 🍅\n\n1834'te domates eczane rafına çıktı. Sonra ne oldu? Sen ketçabı en çok neyle seversin?\n\n#Ketçap #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1590,7 +1590,7 @@
   "id": "hikaye-0117-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 20:30",
+  "zaman": "2027-01-17 19:00",
   "dosya": "medya/hikaye-0117-4.jpg",
   "baslik": "Fotoğraf kelimesi ne demek?"
  },
@@ -1598,7 +1598,7 @@
   "id": "pompei",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 21:30",
+  "zaman": "2027-01-17 21:00",
   "dosya": "medya/pompei.mp4",
   "metin": "Pompeii'de zaman nasıl durdu? 🌋\n\nEkmekler, resimler, sloganlar. Hepsi külün altında kaldı. Sence bizden geriye ne kalırdı?\n\n#Pompeii #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1609,7 +1609,7 @@
   "id": "hikaye-0117-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-17 22:00",
+  "zaman": "2027-01-17 23:00",
   "dosya": "medya/hikaye-0117-5.jpg",
   "baslik": "Kar yağınca neden sessizlik olur?"
  },
@@ -1617,15 +1617,23 @@
   "id": "hikaye-0118-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 09:30",
+  "zaman": "2027-01-18 09:00",
   "dosya": "medya/hikaye-0118-1.jpg",
   "baslik": "İlk Benz otomobilin üç tekeri vardı!"
+ },
+ {
+  "id": "hikaye-0118-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-18 11:00",
+  "dosya": "medya/hikaye-0118-2.jpg",
+  "baslik": "Timsah taş yutar!"
  },
  {
   "id": "deve",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 12:30",
+  "zaman": "2027-01-18 13:00",
   "dosya": "medya/deve.mp4",
   "metin": "Devenin hörgücünde su mu var? 🐪\n\nÇoğumuz su sanıyoruz. Doğru cevap videoda. Sen biliyor muydun?\n\n#Deve #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1633,18 +1641,10 @@
   "kapak": "medya/kapak-deve.jpg"
  },
  {
-  "id": "hikaye-0118-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-18 13:30",
-  "dosya": "medya/hikaye-0118-2.jpg",
-  "baslik": "Timsah taş yutar!"
- },
- {
   "id": "hikaye-0118-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 17:30",
+  "zaman": "2027-01-18 15:00",
   "dosya": "medya/hikaye-0118-3.jpg",
   "baslik": "Buzdağının çoğu suyun altında!"
  },
@@ -1652,7 +1652,7 @@
   "id": "havuc",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 18:30",
+  "zaman": "2027-01-18 17:00",
   "dosya": "medya/havuc.mp4",
   "metin": "Havuç eskiden ne renkti? 🥕\n\nTuruncu havuç sonradan yaygınlaştı. İlk havuçların rengini tahmin et.\n\n#Havuç #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1663,7 +1663,7 @@
   "id": "hikaye-0118-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 20:30",
+  "zaman": "2027-01-18 19:00",
   "dosya": "medya/hikaye-0118-4.jpg",
   "baslik": "Fren balatasında onun payı var!"
  },
@@ -1671,7 +1671,7 @@
   "id": "gobekli",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 21:30",
+  "zaman": "2027-01-18 21:00",
   "dosya": "medya/gobekli.mp4",
   "metin": "Göbeklitepe ne kadar eski? 🏺\n\nYazıdan da çanak çömlekten de önce. Sence toprağın altında daha neler var?\n\n#Göbeklitepe #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1682,7 +1682,7 @@
   "id": "hikaye-0118-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-18 22:00",
+  "zaman": "2027-01-18 23:00",
   "dosya": "medya/hikaye-0118-5.jpg",
   "baslik": "Timsahın yakın akrabası kuşlar!"
  },
@@ -1690,15 +1690,23 @@
   "id": "hikaye-0119-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 09:30",
+  "zaman": "2027-01-19 09:00",
   "dosya": "medya/hikaye-0119-1.jpg",
   "baslik": "Göbeklitepe'yi bir çoban mı buldu?"
+ },
+ {
+  "id": "hikaye-0119-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-19 11:00",
+  "dosya": "medya/hikaye-0119-2.jpg",
+  "baslik": "Kurbağa suyu derisiyle içer!"
  },
  {
   "id": "zebra",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 12:30",
+  "zaman": "2027-01-19 13:00",
   "dosya": "medya/zebra.mp4",
   "metin": "Zebra neden çizgili? 🦓\n\nCevap bir sineğin gözünde saklı olabilir. Sence beyaz üstüne siyah mı, siyah üstüne beyaz mı?\n\n#Zebra #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1706,18 +1714,10 @@
   "kapak": "medya/kapak-zebra.jpg"
  },
  {
-  "id": "hikaye-0119-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-19 13:30",
-  "dosya": "medya/hikaye-0119-2.jpg",
-  "baslik": "Kurbağa suyu derisiyle içer!"
- },
- {
   "id": "hikaye-0119-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 17:30",
+  "zaman": "2027-01-19 15:00",
   "dosya": "medya/hikaye-0119-3.jpg",
   "baslik": "Bazı bambular 120 yılda bir çiçek açar!"
  },
@@ -1725,7 +1725,7 @@
   "id": "kuzeyisik",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 18:30",
+  "zaman": "2027-01-19 17:00",
   "dosya": "medya/kuzeyisik.mp4",
   "metin": "Kuzey ışıkları neden yeşil? 🌌\n\nYeşil, kırmızı, mor. Hepsinin sebebi havada. Canlı görmek ister miydin?\n\n#KuzeyIşıkları #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1736,7 +1736,7 @@
   "id": "hikaye-0119-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 20:30",
+  "zaman": "2027-01-19 19:00",
   "dosya": "medya/hikaye-0119-4.jpg",
   "baslik": "Kurbağa yutarken gözünü kullanır!"
  },
@@ -1744,7 +1744,7 @@
   "id": "galata",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 21:30",
+  "zaman": "2027-01-19 21:00",
   "dosya": "medya/galata.mp4",
   "metin": "Galata Kulesi'ni kim yaptı? 🗼\n\nİstanbul fethedilmeden önce de oradaydı. Tepesine hiç çıktın mı?\n\n#GalataKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1755,7 +1755,7 @@
   "id": "hikaye-0119-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-19 22:00",
+  "zaman": "2027-01-19 23:00",
   "dosya": "medya/hikaye-0119-5.jpg",
   "baslik": "Panda günde ne kadar bambu yer?"
  },
@@ -1763,15 +1763,23 @@
   "id": "hikaye-0120-1",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 09:30",
+  "zaman": "2027-01-20 09:00",
   "dosya": "medya/hikaye-0120-1.jpg",
   "baslik": "Tac Mahal renk değiştirir!"
+ },
+ {
+  "id": "hikaye-0120-2",
+  "tur": "hikaye",
+  "durum": "bekliyor",
+  "zaman": "2027-01-20 11:00",
+  "dosya": "medya/hikaye-0120-2.jpg",
+  "baslik": "Ayçiçeği tek bir çiçek değil!"
  },
  {
   "id": "fil",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 12:30",
+  "zaman": "2027-01-20 13:00",
   "dosya": "medya/fil.mp4",
   "metin": "Filin hortumunda kaç kemik var? 🐘\n\nHem koca bir dalı kaldırıyor hem de yerden bir fıstık alıyor. İçinde kaç kemik olduğunu tahmin et.\n\n#Fil #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1779,18 +1787,10 @@
   "kapak": "medya/kapak-fil.jpg"
  },
  {
-  "id": "hikaye-0120-2",
-  "tur": "hikaye",
-  "durum": "bekliyor",
-  "zaman": "2027-01-20 13:30",
-  "dosya": "medya/hikaye-0120-2.jpg",
-  "baslik": "Ayçiçeği tek bir çiçek değil!"
- },
- {
   "id": "hikaye-0120-3",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 17:30",
+  "zaman": "2027-01-20 15:00",
   "dosya": "medya/hikaye-0120-3.jpg",
   "baslik": "Köpekler renk görür!"
  },
@@ -1798,7 +1798,7 @@
   "id": "bal",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 18:30",
+  "zaman": "2027-01-20 17:00",
   "dosya": "medya/bal.mp4",
   "metin": "Bal neden bozulmaz? 🍯\n\nKapağı kapalı bal yıllarca dayanır. Sırrı içindeki suda. Senin balın hiç şekerlendi mi?\n\n#Bal #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1809,7 +1809,7 @@
   "id": "hikaye-0120-4",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 20:30",
+  "zaman": "2027-01-20 19:00",
   "dosya": "medya/hikaye-0120-4.jpg",
   "baslik": "Ayçiçeğinin deseninde matematik var!"
  },
@@ -1817,7 +1817,7 @@
   "id": "tacmahal",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 21:30",
+  "zaman": "2027-01-20 21:00",
   "dosya": "medya/tacmahal.mp4",
   "metin": "Tac Mahal'in kuleleri neden eğik? 🕌\n\nFotoğrafa dikkatli bak. Kuleler tam dik değil. Sebebi videoda.\n\n#TacMahal #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1828,7 +1828,7 @@
   "id": "hikaye-0120-5",
   "tur": "hikaye",
   "durum": "bekliyor",
-  "zaman": "2027-01-20 22:00",
+  "zaman": "2027-01-20 23:00",
   "dosya": "medya/hikaye-0120-5.jpg",
   "baslik": "Köpek kuyruğu her zaman mutluluk demek değil!"
  },
@@ -1836,7 +1836,7 @@
   "id": "ayasofya",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-21 21:30",
+  "zaman": "2027-01-21 21:00",
   "dosya": "medya/ayasofya.mp4",
   "metin": "Ayasofya kaç yılda yapıldı? 🕌\n\nBöyle bir yapı için şaşırtıcı bir süre. Ayasofya'yı hiç gezdin mi?\n\n#Ayasofya #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1847,7 +1847,7 @@
   "id": "goldengate",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-22 21:30",
+  "zaman": "2027-01-22 21:00",
   "dosya": "medya/goldengate.mp4",
   "metin": "Golden Gate neden turuncu? 🌉\n\nAz kalsın sarı siyah çizgili olacaktı. Sence hangisi daha güzel olurdu?\n\n#GoldenGate #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1858,7 +1858,7 @@
   "id": "kapadokya",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-23 21:30",
+  "zaman": "2027-01-23 21:00",
   "dosya": "medya/kapadokya.mp4",
   "metin": "Yerin altında şehir olur mu? 🎈\n\nPeribacalarını herkes biliyor. Peki ya metrelerce aşağıdaki şehirler?\n\n#Kapadokya #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1869,7 +1869,7 @@
   "id": "vangogh",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-24 21:30",
+  "zaman": "2027-01-24 21:00",
   "dosya": "medya/vangogh.mp4",
   "metin": "Yıldızlı Gece nerede yapıldı? 🎨\n\nDünyanın en sevilen resimlerinden biri zor bir dönemde yapıldı. Sence neden bu kadar sevildi?\n\n#VanGogh #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1880,7 +1880,7 @@
   "id": "efes",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-25 21:30",
+  "zaman": "2027-01-25 21:00",
   "dosya": "medya/efes.mp4",
   "metin": "Bu kütüphane bir mezar mı? 🏛️\n\nÜnlü cephenin altında bir sır var. Efes'i gördün mü?\n\n#Efes #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1891,7 +1891,7 @@
   "id": "rosetta",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-26 21:30",
+  "zaman": "2027-01-26 21:00",
   "dosya": "medya/rosetta.mp4",
   "metin": "Mısır yazısı nasıl çözüldü? 📜\n\nTek bir taş, üç ayrı yazı. Binlerce yıllık bir şifre böyle çözüldü.\n\n#RosettaTaşı #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1902,7 +1902,7 @@
   "id": "foto",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-27 21:30",
+  "zaman": "2027-01-27 21:00",
   "dosya": "medya/foto.mp4",
   "metin": "Dünyanın en eski fotoğrafı hangisi? 📷\n\nTek bir kare için saatler gerekti. Senin telefonundaki en eski fotoğraf ne?\n\n#İlkFotoğraf #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1913,7 +1913,7 @@
   "id": "wright",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-28 21:30",
+  "zaman": "2027-01-28 21:00",
   "dosya": "medya/wright.mp4",
   "metin": "İlk uçuş kaç saniye sürdü? ✈️\n\nYıl 1903. Yolculuk göz açıp kapayana kadar bitti ama dünyayı değiştirdi.\n\n#WrightKardeşler #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1924,7 +1924,7 @@
   "id": "bertha",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-29 21:30",
+  "zaman": "2027-01-29 21:00",
   "dosya": "medya/bertha.mp4",
   "metin": "İlk uzun araba yolculuğunu kim yaptı? 🚗\n\nKocasına haber vermeden yola çıktı ve tarihe geçti. Sen cesaret eder miydin?\n\n#BerthaBenz #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
@@ -1935,7 +1935,7 @@
   "id": "vanilya",
   "tur": "reels",
   "durum": "bekliyor",
-  "zaman": "2027-01-30 21:30",
+  "zaman": "2027-01-30 21:00",
   "dosya": "medya/vanilya.mp4",
   "metin": "Vanilya neden bu kadar pahalı? 🌼\n\nÇiçeği bir gün açık kalıyor. Yöntemi bulan ise 12 yaşında bir çocuktu.\n\n#Vanilya #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
