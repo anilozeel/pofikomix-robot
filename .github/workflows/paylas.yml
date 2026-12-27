@@ -14,6 +14,7 @@ on:
         default: dene
 permissions:
   contents: write
+  actions: write   # nöbeti devretmek için
 concurrency:
   group: ${{ inputs.mod == 'dene' && 'dene' || 'paylas' }}
   cancel-in-progress: false
@@ -22,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
+      - id: basla
+        run: echo "an=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         with: { ref: "${{ github.event.repository.default_branch }}" }
       - run: |
@@ -34,3 +37,11 @@ jobs:
           YAYIN: ${{ vars.YAYIN }}
           MEDYA_URL: ${{ vars.MEDYA_URL }}
           KAYDET_KOMUTU: bash kaydet.sh
+      # Nöbet bitince, 6 saat içinde paylaşım varsa yeni nöbeti başlatır. Kısa süren (hatalı ya da boş) tur devretmez: döngü olmaz
+      - if: ${{ !cancelled() && inputs.mod != 'dene' && vars.YAYIN == 'acik' }}
+        run: |
+          gecen=$(( $(date +%s) - $(date -d "$BASLADI" +%s) ))
+          if [ "$gecen" -gt 1200 ] && python3 robot.py yakin; then gh workflow run paylas.yml -f mod=paylas; else echo "Devredilmedi ($gecen sn)"; fi
+        env:
+          BASLADI: ${{ steps.basla.outputs.an }}
+          GH_TOKEN: ${{ github.token }}

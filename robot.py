@@ -100,7 +100,12 @@ def nobet(saat):
         if not kalan or min(kalan) >= bitis or simdi >= bitis: return hata
         time.sleep(max(20, min(600, (min(kalan) - simdi).total_seconds() + 5) if min(kalan) > simdi else 300))
 
+def yakin(saat=6):
+    """6 saat içinde bekleyen paylaşım var mı?"""
+    return any(k["durum"] == "bekliyor" and zaman(k) <= dt.datetime.now(TR) + dt.timedelta(hours=saat) for k in oku())
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["yakin"]: sys.exit(0 if yakin() else 1)
     plan = json.load(open(PLAN, encoding="utf-8"))
     try:
         if sys.argv[1:] == ["dene"]: dene(plan)
