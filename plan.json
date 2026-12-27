@@ -84,9 +84,10 @@
   "dosya": "medya/titanik.mp4",
   "metin": "Titanik'in dördüncü bacası ne işe yarıyordu? 🚢\n\nTitanik'in dört bacası vardı ama biri kazanlara bağlı değildi. Sence bu bir hile miydi? 👇\n\n#Titanik #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Titanik'in dördüncü bacası ne işe yarıyordu?",
-  "kapak": "medya/kapak-titanik.jpg"
+  "kapak": "medya/kapak-titanik.jpg",
+  "medya_id": "18124838333003428"
  },
  {
   "id": "hikaye-1227b-2",
