@@ -73,8 +73,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-27 09:30",
   "dosya": "medya/hikaye-1227b-1.jpg",
-  "durum": "deneniyor",
-  "baslik": "Titanik'in iki kardeşi vardı!"
+  "durum": "paylaşıldı",
+  "baslik": "Titanik'in iki kardeşi vardı!",
+  "medya_id": "18090548783357333"
  },
  {
   "id": "titanik",
