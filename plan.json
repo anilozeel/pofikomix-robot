@@ -124,8 +124,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-27 20:30",
   "dosya": "medya/hikaye-1227b-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Bu heykel gemiyle geldi!"
+  "durum": "paylaşıldı",
+  "baslik": "Bu heykel gemiyle geldi!",
+  "medya_id": "18102972263663050"
  },
  {
   "id": "hikaye-1227b-5",
