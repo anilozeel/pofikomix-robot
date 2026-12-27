@@ -105,9 +105,10 @@
   "dosya": "medya/flamingo.mp4",
   "metin": "Flamingolar neden pembe? 🦩\n\nFlamingolar pembe doğmaz, yavrular gri tüylüdür. Pembe rengi yediklerinden alırlar.\n\n#Flamingo #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Flamingolar neden pembe?",
-  "kapak": "medya/kapak-flamingo.jpg"
+  "kapak": "medya/kapak-flamingo.jpg",
+  "medya_id": "18238467496325596"
  },
  {
   "id": "hikaye-1227b-3",
