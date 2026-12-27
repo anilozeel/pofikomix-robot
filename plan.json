@@ -133,8 +133,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-27 22:00",
   "dosya": "medya/hikaye-1227b-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Penguen suda uçar gibi yüzer!"
+  "durum": "paylaşıldı",
+  "baslik": "Penguen suda uçar gibi yüzer!",
+  "medya_id": "17936972355427865"
  },
  {
   "id": "hikaye-1228-1",
