@@ -142,8 +142,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-28 09:00",
   "dosya": "medya/hikaye-1228-1.jpg",
-  "durum": "deneniyor",
-  "baslik": "Mona Lisa'nın kaşı nerede?"
+  "durum": "paylaşıldı",
+  "baslik": "Mona Lisa'nın kaşı nerede?",
+  "medya_id": "17956148205056563"
  },
  {
   "id": "hikaye-1228-2",
