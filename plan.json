@@ -202,8 +202,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-28 23:00",
   "dosya": "medya/hikaye-1228-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Titanik'in bir bacası farklıydı!"
+  "durum": "paylaşıldı",
+  "baslik": "Titanik'in bir bacası farklıydı!",
+  "medya_id": "17907244986609990"
  },
  {
   "id": "hikaye-1229-1",
