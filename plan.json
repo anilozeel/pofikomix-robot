@@ -172,8 +172,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-28 15:00",
   "dosya": "medya/hikaye-1228-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Mona Lisa'yı bu adam çaldı!"
+  "durum": "paylaşıldı",
+  "baslik": "Mona Lisa'yı bu adam çaldı!",
+  "medya_id": "17985807225158791"
  },
  {
   "id": "hikaye-1228-4",
