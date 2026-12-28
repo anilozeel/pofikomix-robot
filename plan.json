@@ -181,8 +181,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-28 19:00",
   "dosya": "medya/hikaye-1228-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Neden tek ayakta duruyor?"
+  "durum": "paylaşıldı",
+  "baslik": "Neden tek ayakta duruyor?",
+  "medya_id": "18004308456021059"
  },
  {
   "id": "kopek-baligi",
