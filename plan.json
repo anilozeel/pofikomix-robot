@@ -242,6 +242,17 @@
   "baslik": "Japon balığı gözünü kapatamaz!"
  },
  {
+  "id": "mariana",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2026-12-29 17:00",
+  "dosya": "medya/mariana.mp4",
+  "metin": "Okyanusun en dibinde ne var? 🌊\n\nEverest'in bile sığdığı bir çukur. Dibinde bulunan şey ise tanıdık.\n\n#Okyanus #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Okyanusun en dibinde ne var?",
+  "kapak": "medya/kapak-mariana.jpg"
+ },
+ {
   "id": "hikaye-1229-4",
   "tur": "hikaye",
   "zaman": "2026-12-29 19:00",
@@ -302,6 +313,17 @@
   "dosya": "medya/hikaye-1230-3.jpg",
   "durum": "bekliyor",
   "baslik": "Eyfel'in boyu havaya göre değişir!"
+ },
+ {
+  "id": "buzullar",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2026-12-30 17:00",
+  "dosya": "medya/buzullar.mp4",
+  "metin": "Bütün buzlar erise ne olurdu? 🧊\n\nYetmiş metre kulağa az geliyor. Bir de şehrinin haritasına bak.\n\n#Buzul #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Bütün buzlar erise ne olurdu?",
+  "kapak": "medya/kapak-buzullar.jpg"
  },
  {
   "id": "hikaye-1230-4",
@@ -366,6 +388,17 @@
   "baslik": "Bu taçta 25 pencere var!"
  },
  {
+  "id": "ucakcami",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2026-12-31 17:00",
+  "dosya": "medya/ucakcami.mp4",
+  "metin": "Uçak camları neden yuvarlak? 🪟\n\nTatlı bir tasarım değil, acı bir ders. Uçarken camın kenarına bir daha bak.\n\n#Uçak #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Uçak camları neden yuvarlak?",
+  "kapak": "medya/kapak-ucakcami.jpg"
+ },
+ {
   "id": "hikaye-1231-4",
   "tur": "hikaye",
   "zaman": "2026-12-31 19:00",
@@ -426,6 +459,17 @@
   "dosya": "medya/hikaye-0101-3.jpg",
   "durum": "bekliyor",
   "baslik": "Flamingo baş aşağı yemek yer!"
+ },
+ {
+  "id": "tunel",
+  "tur": "reels",
+  "durum": "bekliyor",
+  "zaman": "2027-01-01 17:00",
+  "dosya": "medya/tunel.mp4",
+  "metin": "Dünya'nın içinden atlasaydın? 🕳️\n\nHava direnci olmasa öbür uca varman bir dizi bölümünden kısa sürerdi. Sonra ne olurdu?\n\n#Dünya #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "yapay_ses": true,
+  "baslik": "Dünya'nın içinden atlasaydın?",
+  "kapak": "medya/kapak-tunel.jpg"
  },
  {
   "id": "hikaye-0101-4",
@@ -1093,15 +1137,15 @@
   "baslik": "Sfenks'in sakalı da vardı!"
  },
  {
-  "id": "tunel",
+  "id": "bertha",
   "tur": "reels",
   "durum": "bekliyor",
   "zaman": "2027-01-10 21:00",
-  "dosya": "medya/tunel.mp4",
-  "metin": "Dünya'nın içinden atlasaydın? 🕳️\n\nHava direnci olmasa öbür uca varman bir dizi bölümünden kısa sürerdi. Sonra ne olurdu?\n\n#Dünya #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "dosya": "medya/bertha.mp4",
+  "metin": "İlk uzun araba yolculuğunu kim yaptı? 🚗\n\nKocasına haber vermeden yola çıktı ve tarihe geçti. Sen cesaret eder miydin?\n\n#BerthaBenz #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "baslik": "Dünya'nın içinden atlasaydın?",
-  "kapak": "medya/kapak-tunel.jpg"
+  "baslik": "İlk uzun araba yolculuğunu kim yaptı?",
+  "kapak": "medya/kapak-bertha.jpg"
  },
  {
   "id": "hikaye-0110-5",
@@ -1147,15 +1191,15 @@
   "baslik": "Safran da elle toplanır!"
  },
  {
-  "id": "ucakcami",
+  "id": "vanilya",
   "tur": "reels",
   "durum": "bekliyor",
   "zaman": "2027-01-11 17:00",
-  "dosya": "medya/ucakcami.mp4",
-  "metin": "Uçak camları neden yuvarlak? 🪟\n\nTatlı bir tasarım değil, acı bir ders. Uçarken camın kenarına bir daha bak.\n\n#Uçak #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "dosya": "medya/vanilya.mp4",
+  "metin": "Vanilya neden bu kadar pahalı? 🌼\n\nÇiçeği bir gün açık kalıyor. Yöntemi bulan ise 12 yaşında bir çocuktu.\n\n#Vanilya #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "baslik": "Uçak camları neden yuvarlak?",
-  "kapak": "medya/kapak-ucakcami.jpg"
+  "baslik": "Vanilya neden bu kadar pahalı?",
+  "kapak": "medya/kapak-vanilya.jpg"
  },
  {
   "id": "hikaye-0111-4",
@@ -1385,15 +1429,15 @@
   "baslik": "Karıncalar neden sıra hâlinde yürür?"
  },
  {
-  "id": "mariana",
+  "id": "foto",
   "tur": "reels",
   "durum": "bekliyor",
   "zaman": "2027-01-14 21:00",
-  "dosya": "medya/mariana.mp4",
-  "metin": "Okyanusun en dibinde ne var? 🌊\n\nEverest'in bile sığdığı bir çukur. Dibinde bulunan şey ise tanıdık.\n\n#Okyanus #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "dosya": "medya/foto.mp4",
+  "metin": "Dünyanın en eski fotoğrafı hangisi? 📷\n\nTek bir kare için saatler gerekti. Senin telefonundaki en eski fotoğraf ne?\n\n#İlkFotoğraf #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "baslik": "Okyanusun en dibinde ne var?",
-  "kapak": "medya/kapak-mariana.jpg"
+  "baslik": "Dünyanın en eski fotoğrafı hangisi?",
+  "kapak": "medya/kapak-foto.jpg"
  },
  {
   "id": "hikaye-0114-5",
@@ -1458,15 +1502,15 @@
   "baslik": "Bukalemunun dili boyundan uzun!"
  },
  {
-  "id": "buzullar",
+  "id": "wright",
   "tur": "reels",
   "durum": "bekliyor",
   "zaman": "2027-01-15 21:00",
-  "dosya": "medya/buzullar.mp4",
-  "metin": "Bütün buzlar erise ne olurdu? 🧊\n\nYetmiş metre kulağa az geliyor. Bir de şehrinin haritasına bak.\n\n#Buzul #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
+  "dosya": "medya/wright.mp4",
+  "metin": "İlk uçuş kaç saniye sürdü? ✈️\n\nYıl 1903. Yolculuk göz açıp kapayana kadar bitti ama dünyayı değiştirdi.\n\n#WrightKardeşler #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "baslik": "Bütün buzlar erise ne olurdu?",
-  "kapak": "medya/kapak-buzullar.jpg"
+  "baslik": "İlk uçuş kaç saniye sürdü?",
+  "kapak": "medya/kapak-wright.jpg"
  },
  {
   "id": "hikaye-0115-5",
@@ -1906,49 +1950,5 @@
   "yapay_ses": true,
   "baslik": "Mısır yazısı nasıl çözüldü?",
   "kapak": "medya/kapak-rosetta.jpg"
- },
- {
-  "id": "foto",
-  "tur": "reels",
-  "durum": "bekliyor",
-  "zaman": "2027-01-27 21:00",
-  "dosya": "medya/foto.mp4",
-  "metin": "Dünyanın en eski fotoğrafı hangisi? 📷\n\nTek bir kare için saatler gerekti. Senin telefonundaki en eski fotoğraf ne?\n\n#İlkFotoğraf #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
-  "yapay_ses": true,
-  "baslik": "Dünyanın en eski fotoğrafı hangisi?",
-  "kapak": "medya/kapak-foto.jpg"
- },
- {
-  "id": "wright",
-  "tur": "reels",
-  "durum": "bekliyor",
-  "zaman": "2027-01-28 21:00",
-  "dosya": "medya/wright.mp4",
-  "metin": "İlk uçuş kaç saniye sürdü? ✈️\n\nYıl 1903. Yolculuk göz açıp kapayana kadar bitti ama dünyayı değiştirdi.\n\n#WrightKardeşler #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
-  "yapay_ses": true,
-  "baslik": "İlk uçuş kaç saniye sürdü?",
-  "kapak": "medya/kapak-wright.jpg"
- },
- {
-  "id": "bertha",
-  "tur": "reels",
-  "durum": "bekliyor",
-  "zaman": "2027-01-29 21:00",
-  "dosya": "medya/bertha.mp4",
-  "metin": "İlk uzun araba yolculuğunu kim yaptı? 🚗\n\nKocasına haber vermeden yola çıktı ve tarihe geçti. Sen cesaret eder miydin?\n\n#BerthaBenz #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
-  "yapay_ses": true,
-  "baslik": "İlk uzun araba yolculuğunu kim yaptı?",
-  "kapak": "medya/kapak-bertha.jpg"
- },
- {
-  "id": "vanilya",
-  "tur": "reels",
-  "durum": "bekliyor",
-  "zaman": "2027-01-30 21:00",
-  "dosya": "medya/vanilya.mp4",
-  "metin": "Vanilya neden bu kadar pahalı? 🌼\n\nÇiçeği bir gün açık kalıyor. Yöntemi bulan ise 12 yaşında bir çocuktu.\n\n#Vanilya #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
-  "yapay_ses": true,
-  "baslik": "Vanilya neden bu kadar pahalı?",
-  "kapak": "medya/kapak-vanilya.jpg"
  }
 ]
