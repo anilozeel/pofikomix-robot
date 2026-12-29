@@ -281,12 +281,13 @@
  {
   "id": "komik-takip",
   "tur": "reels",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2026-12-29 22:00",
   "dosya": "medya/komik-takip.mp4",
   "metin": "Parmağınla durdur, sana ne çıktı? 😂\n\nÇıkanı yorumlara yaz, sonra arkadaşına gönder. Bakalım ona ne çıkacak 👇\n\nBeğenmeyi, kaydetmeyi ve takip etmeyi unutma 🙂\n\n#Komik #Eğlence #Mizah #Pofikomix",
   "baslik": "Parmağınla durdur, sana ne çıktı?",
-  "kapak": "medya/kapak-komik-takip.jpg"
+  "kapak": "medya/kapak-komik-takip.jpg",
+  "medya_id": "18117371993182065"
  },
  {
   "id": "hikaye-1229-5",
