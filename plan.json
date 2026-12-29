@@ -262,8 +262,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-29 19:00",
   "dosya": "medya/hikaye-1229-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Bir kule, neredeyse 200 yıl!"
+  "durum": "paylaşıldı",
+  "baslik": "Bir kule, neredeyse 200 yıl!",
+  "medya_id": "18118376759163154"
  },
  {
   "id": "muz",
