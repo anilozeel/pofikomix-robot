@@ -231,9 +231,10 @@
   "dosya": "medya/pisa.mp4",
   "metin": "Pisa Kulesi neden yıkılmadı?\n\nKule daha yapılırken eğrilmeye başladı. Onu kurtaran, inşaatın yaklaşık 100 yıl durması oldu.\n\n#PisaKulesi #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Pisa Kulesi neden yıkılmadı?",
-  "kapak": "medya/kapak-pisa.jpg"
+  "kapak": "medya/kapak-pisa.jpg",
+  "medya_id": "18671061451006687"
  },
  {
   "id": "hikaye-1229-3",
