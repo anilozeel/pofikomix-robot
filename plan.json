@@ -294,8 +294,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-29 23:00",
   "dosya": "medya/hikaye-1229-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Çileğin üstündekiler çekirdek değil!"
+  "durum": "paylaşıldı",
+  "baslik": "Çileğin üstündekiler çekirdek değil!",
+  "medya_id": "18103962845442207"
  },
  {
   "id": "hikaye-1230-1",
