@@ -323,9 +323,10 @@
   "dosya": "medya/big-ben.mp4",
   "metin": "Big Ben aslında kulenin adı değil 🕰️\n\nBig Ben, kulenin içindeki dev çanın adı. Kulenin bugünkü resmî adı ise Elizabeth Kulesi.\n\n#BigBen #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Big Ben aslında kulenin adı değil",
-  "kapak": "medya/kapak-big-ben.jpg"
+  "kapak": "medya/kapak-big-ben.jpg",
+  "medya_id": "18124661342063522"
  },
  {
   "id": "hikaye-1230-3",
