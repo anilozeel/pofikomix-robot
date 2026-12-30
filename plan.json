@@ -340,13 +340,14 @@
  {
   "id": "buzullar",
   "tur": "reels",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2026-12-30 17:00",
   "dosya": "medya/buzullar.mp4",
   "metin": "Bütün buzlar erise ne olurdu? 🧊\n\nYetmiş metre kulağa az geliyor. Bir de şehrinin haritasına bak.\n\n#Buzul #NeOlurdu #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
   "baslik": "Bütün buzlar erise ne olurdu?",
-  "kapak": "medya/kapak-buzullar.jpg"
+  "kapak": "medya/kapak-buzullar.jpg",
+  "medya_id": "18126092138067406"
  },
  {
   "id": "hikaye-1230-4",
