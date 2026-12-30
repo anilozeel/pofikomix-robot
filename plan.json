@@ -354,8 +354,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-30 19:00",
   "dosya": "medya/hikaye-1230-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Penguenin dizi var!"
+  "durum": "paylaşıldı",
+  "baslik": "Penguenin dizi var!",
+  "medya_id": "18003736263073566"
  },
  {
   "id": "kelebek",
