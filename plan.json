@@ -333,8 +333,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-30 15:00",
   "dosya": "medya/hikaye-1230-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Eyfel'in boyu havaya göre değişir!"
+  "durum": "paylaşıldı",
+  "baslik": "Eyfel'in boyu havaya göre değişir!",
+  "medya_id": "18128187745731164"
  },
  {
   "id": "buzullar",
