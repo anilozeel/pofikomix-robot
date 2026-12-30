@@ -303,8 +303,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-30 09:00",
   "dosya": "medya/hikaye-1230-1.jpg",
-  "durum": "deneniyor",
-  "baslik": "Big Ben kulenin adı değil!"
+  "durum": "paylaşıldı",
+  "baslik": "Big Ben kulenin adı değil!",
+  "medya_id": "18514331752096715"
  },
  {
   "id": "hikaye-1230-2",
