@@ -375,8 +375,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-30 23:00",
   "dosya": "medya/hikaye-1230-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Big Ben'in çanı çatlak!"
+  "durum": "paylaşıldı",
+  "baslik": "Big Ben'in çanı çatlak!",
+  "medya_id": "18672920995036609"
  },
  {
   "id": "hikaye-1231-1",
