@@ -414,8 +414,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-31 15:00",
   "dosya": "medya/hikaye-1231-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Bu taçta 25 pencere var!"
+  "durum": "paylaşıldı",
+  "baslik": "Bu taçta 25 pencere var!",
+  "medya_id": "18144837256640669"
  },
  {
   "id": "ucakcami",
