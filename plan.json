@@ -393,8 +393,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-31 11:00",
   "dosya": "medya/hikaye-1231-2.jpg",
-  "durum": "deneniyor",
-  "baslik": "Penguenin ayağı neden donmaz?"
+  "durum": "paylaşıldı",
+  "baslik": "Penguenin ayağı neden donmaz?",
+  "medya_id": "17888995179526382"
  },
  {
   "id": "ozgurluk",
