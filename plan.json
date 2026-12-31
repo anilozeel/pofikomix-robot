@@ -421,13 +421,14 @@
  {
   "id": "ucakcami",
   "tur": "reels",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2026-12-31 17:00",
   "dosya": "medya/ucakcami.mp4",
   "metin": "Uçak camları neden yuvarlak? 🪟\n\nTatlı bir tasarım değil, acı bir ders. Uçarken camın kenarına bir daha bak.\n\n#Uçak #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
   "baslik": "Uçak camları neden yuvarlak?",
-  "kapak": "medya/kapak-ucakcami.jpg"
+  "kapak": "medya/kapak-ucakcami.jpg",
+  "medya_id": "17970083655239248"
  },
  {
   "id": "hikaye-1231-4",
