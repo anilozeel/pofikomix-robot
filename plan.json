@@ -446,9 +446,10 @@
   "dosya": "medya/penguen.mp4",
   "metin": "Bu penguenler birbirinden taş çalıyor 🐧\n\nBazı penguenler yuvasını taştan yapar. İyi taş az olunca komşunun yuvasından çalanlar da olur.\n\n#Penguen #Doğa #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Bu penguenler birbirinden taş çalıyor",
-  "kapak": "medya/kapak-penguen.jpg"
+  "kapak": "medya/kapak-penguen.jpg",
+  "medya_id": "17902577970412048"
  },
  {
   "id": "hikaye-1231-5",
