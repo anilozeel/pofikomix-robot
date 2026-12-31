@@ -384,8 +384,9 @@
   "tur": "hikaye",
   "zaman": "2026-12-31 09:00",
   "dosya": "medya/hikaye-1231-1.jpg",
-  "durum": "deneniyor",
-  "baslik": "Özgürlük Heykeli yeşil değildi!"
+  "durum": "paylaşıldı",
+  "baslik": "Özgürlük Heykeli yeşil değildi!",
+  "medya_id": "17971651790979933"
  },
  {
   "id": "hikaye-1231-2",
