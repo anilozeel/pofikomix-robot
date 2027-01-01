@@ -516,8 +516,9 @@
   "tur": "hikaye",
   "zaman": "2027-01-01 19:00",
   "dosya": "medya/hikaye-0101-4.jpg",
-  "durum": "deneniyor",
-  "baslik": "Bu hayvan 9 gün yüzebilir!"
+  "durum": "paylaşıldı",
+  "baslik": "Bu hayvan 9 gün yüzebilir!",
+  "medya_id": "18049095368846744"
  },
  {
   "id": "kutup-ayisi",
