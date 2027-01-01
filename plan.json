@@ -485,9 +485,10 @@
   "dosya": "medya/selfie.mp4",
   "metin": "Bu selfie 1839'da çekildi 📷\n\nRobert Cornelius, 1839'da kendi fotoğrafını çekti. Bilinen en eski selfie'lerden biri sayılıyor.\n\n#Selfie #Tarih #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "baslik": "Bu selfie 1839'da çekildi",
-  "kapak": "medya/kapak-selfie.jpg"
+  "kapak": "medya/kapak-selfie.jpg",
+  "medya_id": "18033201572874090"
  },
  {
   "id": "hikaye-0101-3",
