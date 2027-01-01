@@ -474,8 +474,9 @@
   "tur": "hikaye",
   "zaman": "2027-01-01 11:00",
   "dosya": "medya/hikaye-0101-2.jpg",
-  "durum": "deneniyor",
-  "baslik": "Eyfel 20 yıl sonra sökülecekti!"
+  "durum": "paylaşıldı",
+  "baslik": "Eyfel 20 yıl sonra sökülecekti!",
+  "medya_id": "17943428832410995"
  },
  {
   "id": "selfie",
