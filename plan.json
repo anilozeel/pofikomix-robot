@@ -537,8 +537,9 @@
   "tur": "hikaye",
   "zaman": "2027-01-01 23:00",
   "dosya": "medya/hikaye-0101-5.jpg",
-  "durum": "deneniyor",
-  "baslik": "Muz üzümsü, çilek değil!"
+  "durum": "paylaşıldı",
+  "baslik": "Muz üzümsü, çilek değil!",
+  "medya_id": "18023676023976949"
  },
  {
   "id": "hikaye-0102-1",
