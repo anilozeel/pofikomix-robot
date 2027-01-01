@@ -495,8 +495,9 @@
   "tur": "hikaye",
   "zaman": "2027-01-01 15:00",
   "dosya": "medya/hikaye-0101-3.jpg",
-  "durum": "deneniyor",
-  "baslik": "Flamingo baş aşağı yemek yer!"
+  "durum": "paylaşıldı",
+  "baslik": "Flamingo baş aşağı yemek yer!",
+  "medya_id": "18118851197157092"
  },
  {
   "id": "tunel",
