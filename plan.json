@@ -574,10 +574,11 @@
  {
   "id": "hikaye-0102-3",
   "tur": "hikaye",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2027-01-02 15:00",
   "dosya": "medya/hikaye-0102-3.jpg",
-  "baslik": "Bir arı ömründe ne kadar bal yapar?"
+  "baslik": "Bir arı ömründe ne kadar bal yapar?",
+  "medya_id": "18135854431861854"
  },
  {
   "id": "kopek",
