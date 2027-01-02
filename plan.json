@@ -595,10 +595,11 @@
  {
   "id": "hikaye-0102-4",
   "tur": "hikaye",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2027-01-02 19:00",
   "dosya": "medya/hikaye-0102-4.jpg",
-  "baslik": "Zürafanın deseni parmak izi gibi!"
+  "baslik": "Zürafanın deseni parmak izi gibi!",
+  "medya_id": "18108052253652292"
  },
  {
   "id": "dunyadur",
