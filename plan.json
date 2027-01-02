@@ -583,13 +583,14 @@
  {
   "id": "kopek",
   "tur": "reels",
-  "durum": "deneniyor",
+  "durum": "paylaşıldı",
   "zaman": "2027-01-02 17:00",
   "dosya": "medya/kopek.mp4",
   "metin": "Köpekler nasıl bu kadar iyi koku alır? 🐶\n\nBurnunda milyonlarca koku alıcısı var. Köpeğinin burnuna hiç yakından baktın mı?\n\n#Köpek #İlginçBilgiler #BunuBiliyorMuydun #Pofikomix",
   "yapay_ses": true,
   "baslik": "Köpekler nasıl bu kadar iyi koku alır?",
-  "kapak": "medya/kapak-kopek.jpg"
+  "kapak": "medya/kapak-kopek.jpg",
+  "medya_id": "18116951762106227"
  },
  {
   "id": "hikaye-0102-4",
